@@ -1,4 +1,4 @@
-# Wiki page auto-generated from visvis examples
+
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_overview.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_overview.gif)
 

@@ -1,4 +1,4 @@
-# Wiki page auto-generated from visvis examples
+
 
 ```python
 #!/usr/bin/env python
