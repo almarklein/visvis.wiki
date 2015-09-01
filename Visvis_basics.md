@@ -23,7 +23,7 @@ All [Wibjects](cls_Wibject) and [Wobjects](cls_Wobject) have various properties 
 
 ## Naming conventions ##
 
-```
+```python
 # The prefered way to import visvis:
 import visvis as vv
 
@@ -60,7 +60,7 @@ Visvis is designed to be used interactively in a shell. This does mean the shell
 
 
 To chose a backend, the function `vv.use()` can be used:
-```
+```python
 import visvis as vv
 vv.use('qt4') # use qt4
 ```
@@ -68,7 +68,7 @@ If `vv.use()` is not called, or called without an argument, visvis selects a bac
 
 
 Visvis can also be used inside a script. To do so, use the following code:
-```
+```python
 import visvis as vv
 app = vv.use('wx') # or vv.use() to chose a backed automatically
 
