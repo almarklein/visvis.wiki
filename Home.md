@@ -1,5 +1,32 @@
-Welcome to the visvis wiki!
+# Welcome to the Visvis docs!
 
-  * [All visvis classes](classes)
-  * [All visvis functions](functions)
-  * [Code examples](Examples)
+### Main ###
+
+  * [Introduction](Visvis_basics)
+  * [Installation and requirements](Installation)
+  * [Release notes and Roadmap](releaseNotes)
+  * [Features](Features)
+  * [Examples](Examples)
+  * [Screenshots](Screenshots)
+  * [FAQ](FAQ)
+  * [Mission](Mission)
+
+
+### Visvis API (v1.8) ###
+
+  * [The classes](classes)
+  * [The functions](functions)
+
+
+### Doc Topics ###
+  * [Configuring visvis](Settings)
+  * [Events, picking and timers](Events)
+  * [The backends](Backends)
+  * [Visualizing anisotropic data](Anisotropy)
+  * [Creating new Wibjects and Wobjects](creatingWibjectsAndWobjects)
+  * [Limitations of older OpenGl versions](opengl_version_limitations)
+  * [The points module](points_module)
+  * [Colormaps](Colormaps)
+  * [Text and formatting](Text)
+  * [Publishing figures and movies](Publishing)
+  * [Freezing with visvis](Freezing)
