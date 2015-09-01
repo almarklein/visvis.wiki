@@ -9,6 +9,10 @@ on Visvis limited to maintenance such as fixing bugs and implementing small
 features. Vispy will eventually replace Visvis, but at this time it is still
 in development and can not yet replace Visvis.
 
+## Release 1.9.2 (01-09-2015)
+
+* Project transferred to Github
+* A few fixes.
 
 ## Release 1.9 (26-12-2012) ##
 
