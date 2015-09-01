@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_transparentTextures.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_transparentTextures.png)
 
-```
+```python
 #!/usr/bin/env python
 
 """ This example illustrates using transparant textures. This can be used,

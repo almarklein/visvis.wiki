@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_bouncingBall.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_bouncingBall.gif)
 
-```
+```python
 #!/usr/bin/env python
 """ This example shows a ball that bounces on a surface and has
 two balls rotating around it. It illustrates the use of timers

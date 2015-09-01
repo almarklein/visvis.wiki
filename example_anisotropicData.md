@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_anisotropicData.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_anisotropicData.png)
 
-```
+```python
 #!/usr/bin/env python
 import visvis as vv
 from visvis import Aarray

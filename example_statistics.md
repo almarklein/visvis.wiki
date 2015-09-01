@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_statistics.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_statistics.png)
 
-```
+```python
 #!/usr/bin/env python
 """ This example a coupe of ways to visualize statistic data.
 

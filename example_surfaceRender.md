@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_surfaceRender.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_surfaceRender.gif)
 
-```
+```python
 #!/usr/bin/env python
 
 import numpy as np

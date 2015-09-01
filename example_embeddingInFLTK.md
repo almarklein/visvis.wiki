@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_embeddingInFLTK.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_embeddingInFLTK.png)
 
-```
+```python
 #!/usr/bin/env python
 """ 
 This example illustrates embedding a visvis figure in an FLTK application.

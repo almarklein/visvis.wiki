@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_pointCloud.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_pointCloud.gif)
 
-```
+```python
 #!/usr/bin/env python
 
 import numpy as np

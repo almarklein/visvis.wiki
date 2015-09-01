@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_surfaceFromRandomPoints.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_surfaceFromRandomPoints.png)
 
-```
+```python
 #!/usr/bin/env python
 """ Examples of using qhull via scipy to generate 3D plots in visvis.
 Requires numpy ver 1.5, scipy ver 0.9 and qhull from

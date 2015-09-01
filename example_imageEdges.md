@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_imageEdges.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_imageEdges.png)
 
-```
+```python
 #!/usr/bin/env python
 """ This example shows hoe the GLSL program for a 2D texture 
 can be modified to achieve all kinds of graphic effects.

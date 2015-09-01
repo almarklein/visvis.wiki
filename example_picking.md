@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_picking.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_picking.png)
 
-```
+```python
 #!/usr/bin/env python
 
 """ This example illustrates picking using the simple event system.

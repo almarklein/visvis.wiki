@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_text.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_text.png)
 
-```
+```python
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 

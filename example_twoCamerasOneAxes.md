@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_twoCamerasOneAxes.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_twoCamerasOneAxes.gif)
 
-```
+```python
 #!/usr/bin/env python
 """ This example demonstrates how one can use two of the same cameras
 on the same axes.

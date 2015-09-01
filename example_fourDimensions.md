@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_fourDimensions.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_fourDimensions.gif)
 
-```
+```python
 #!/usr/bin/env python
 """ This example illustrates visualizing a four dimensional data set
 (a series of 3D volumes). The same method can be used to visualize

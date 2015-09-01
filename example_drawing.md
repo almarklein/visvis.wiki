@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_drawing.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_drawing.png)
 
-```
+```python
 #!/usr/bin/env python
 """ This example illustrates how to draw lines in an axis,
 for instance for creating annotations.

@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_embeddingInGTK.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_embeddingInGTK.png)
 
-```
+```python
 #!/usr/bin/env python
 """
 This example illustrates embedding a visvis figure in a GTK application.

@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_lightsAndShading.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_lightsAndShading.png)
 
-```
+```python
 #!/usr/bin/env python
 """ This example illustrate different ways to shade mesh objects and
 shows an example with lighting. Two light sources are created and 

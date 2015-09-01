@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_recordingMovies.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_recordingMovies.gif)
 
-```
+```python
 #!/usr/bin/env python
 
 """ Example that demonstrates how movies can be recorded 

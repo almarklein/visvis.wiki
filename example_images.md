@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_images.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_images.png)
 
-```
+```python
 #!/usr/bin/env python
 
 import visvis as vv

@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_customWobject.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_customWobject.png)
 
-```
+```python
 #!/usr/bin/env python
 import visvis as vv
 import OpenGL.GL as gl

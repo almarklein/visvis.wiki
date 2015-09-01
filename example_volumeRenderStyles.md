@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_volumeRenderStyles.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_volumeRenderStyles.gif)
 
-```
+```python
 #!/usr/bin/env python
 """ This example demonstrates rendering a color volume.
 We demonstrate two renderers capable of rendering color data:

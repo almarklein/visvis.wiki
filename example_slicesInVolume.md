@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_slicesInVolume.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_slicesInVolume.gif)
 
-```
+```python
 #!/usr/bin/env python
 """ This example illustrates how you can visualize 
 a volume using 2D slices. 

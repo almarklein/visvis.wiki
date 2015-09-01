@@ -2,7 +2,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_anisotropicData2.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_anisotropicData2.png)
 
-```
+```python
 #!/usr/bin/env python
 """ 
 This example illustrates the use of the Aarray class.

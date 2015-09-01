@@ -4,7 +4,7 @@
 
 ![http://wiki.visvis.googlecode.com/hg/images/examples/example_meshes.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_meshes.gif)
 
-```
+```python
 #!/usr/bin/env python
 """ This example shows all mesh objects that can be created out of the box.
 It also shows the different techniques to apply color to the meshes using
