@@ -17,4 +17,4 @@ app.Run()
 
 Visvis is designed to be easily embeddable in an application. See the examples directory how to do this.
 
-Visvis was set up such that implementing a backend can be done as easily as possible. More information can be found [here](Creating_a_backend.md). Do you want your favorite backend to be supported? Please go ahead and write it yourself! In case of any questions don't hesitate to ask, I'd like to see Visvis be supported on as many backends as possible.
+Visvis was set up such that implementing a backend can be done as easily as possible. More information can be found [here](Creating_a_backend). Do you want your favorite backend to be supported? Please go ahead and write it yourself! In case of any questions don't hesitate to ask, I'd like to see Visvis be supported on as many backends as possible.
