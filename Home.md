@@ -12,7 +12,7 @@
   * [Mission](Mission)
 
 
-### Visvis API (v1.8) ###
+### Visvis API (v1.9) ###
 
   * [The classes](classes)
   * [The functions](functions)
