@@ -4,7 +4,7 @@
 #### <font color='#FFF'>wibject</font> ####
 # <font color='#00B'>class Wibject(parent)</font> #
 
-Inherits from [BaseObject](cls_BaseObject.md).
+Inherits from [BaseObject](cls_BaseObject).
 
 A Wibject (widget object) is a 2D object drawn in  screen coordinates. A Figure is a widget and so are an Axes and a  PushButton. Wibjects have a position property to set their location and size. They also have a background color and multiple event properties.
 
@@ -16,7 +16,7 @@ This class may also be used as a container object for other wibjects.  An instan
 
 **The Wibject class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#bgcolor.md'>bgcolor</a><br /><a href='#eventPosition.md'>eventPosition</a><br /><a href='#position.md'>position</a><br /></td>
+<a href='#bgcolor'>bgcolor</a><br /><a href='#eventPosition'>eventPosition</a><br /><a href='#position'>position</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

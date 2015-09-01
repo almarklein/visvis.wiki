@@ -1,2 +1,2 @@
-  * [All visvis classes](classes.md)
-  * [All visvis functions](functions.md)
+  * [All visvis classes](classes)
+  * [All visvis functions](functions)

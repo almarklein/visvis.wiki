@@ -4,7 +4,7 @@
 #### <font color='#FFF'>texture2d</font> ####
 # <font color='#00B'>class Texture2D(parent, data)</font> #
 
-Inherits from [BaseTexture](cls_BaseTexture.md).
+Inherits from [BaseTexture](cls_BaseTexture).
 
 A data type that represents structured data in two dimensions (an image). Supports grayscale, RGB,  and RGBA images.
 
@@ -16,7 +16,7 @@ Texture2D objects can be created with the function vv.imshow().
 
 **The Texture2D class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#aa.md'>aa</a><br /></td>
+<a href='#aa'>aa</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

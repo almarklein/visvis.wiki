@@ -23,24 +23,24 @@ When fired, all handlers that are bound to the event are called,
 until the event is handled (SetHandled() is called, or a handler returns True). The handlers
 are called with the event object as an argument, the last added handlers are called first.
 
-There are three base event classes, which each have different properties. See the documentation of the [BaseEvent](cls_BaseEvent.md), [MouseEvent](cls_MouseEvent.md) and [KeyEvent](cls_KeyEvent.md) for more information.
+There are three base event classes, which each have different properties. See the documentation of the [BaseEvent](cls_BaseEvent), [MouseEvent](cls_MouseEvent) and [KeyEvent](cls_KeyEvent) for more information.
 
 
 ## Types of events ##
 
 All wibjects and wobjects have the following events:
-  * [eventMouseDown](cls_EventMouseDown.md) `*`
-  * [eventMouseUp](cls_EventMouseUp.md)
-  * [eventDoubleClick](cls_EventDoubleClick.md) `*`
-  * [eventEnter](cls_EventEnter.md)
-  * [eventLeave](cls_EventLeave.md)
-  * [eventMotion](cls_EventMotion.md)
-  * [eventKeyDown](cls_EventKeyDown.md) `*`
-  * [eventKeyUp](cls_EventKeyUp.md) `*`
-  * [eventScroll](cls_EventScroll.md) `*`
+  * [eventMouseDown](cls_EventMouseDown) `*`
+  * [eventMouseUp](cls_EventMouseUp)
+  * [eventDoubleClick](cls_EventDoubleClick) `*`
+  * [eventEnter](cls_EventEnter)
+  * [eventLeave](cls_EventLeave)
+  * [eventMotion](cls_EventMotion)
+  * [eventKeyDown](cls_EventKeyDown) `*`
+  * [eventKeyUp](cls_EventKeyUp) `*`
+  * [eventScroll](cls_EventScroll) `*`
 
 
-All Wibjects also have [eventPosition](cls_EventPosition.md) which is fired when its position changes. Some classes, such as the Figure and PushButton implement more events. See their documentation for more information.
+All Wibjects also have [eventPosition](cls_EventPosition) which is fired when its position changes. Some classes, such as the Figure and PushButton implement more events. See their documentation for more information.
 
 The events marked with a `*` are propagated to the parent object if necessary.
 
@@ -58,11 +58,11 @@ Key events are fired only on the object that is under the mouse, and the event i
 
 Picking of wobjects can be done easily, even when using a 3D camera. This is realized by having an additional render pass in which each item draws in a color specific to its ID. That way, the item under the mouse can be retrieved fast and easily.
 
-See [the picking example](example_picking.md).
+See [the picking example](example_picking).
 
 ## Timers ##
 
-The [Timer](cls_Timer.md) class inherits from the [BaseEvent](cls_BaseEvent.md) class, and thus also has the Bind, Unbind(), and Fire() methods.
+The [Timer](cls_Timer) class inherits from the [BaseEvent](cls_BaseEvent) class, and thus also has the Bind, Unbind(), and Fire() methods.
 
 The Timer class, however, is fired automatically at a certain interval. It has the following methods:
   * init(owner, interval=1000, oneshot=True)

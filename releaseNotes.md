@@ -87,9 +87,9 @@ The major changes in this release are related to the shading code, 3D rendering 
 
 Changes to the use of shading code (GLSL):
 
-Visvis now uses a very flexible system for its shading code, that allows replacing arbitrary parts with new pieces of code. This allows for much better code reuse between the different shaders (which have a significant part that is the same). In addition, it allows users to easily embed pieces of GLSL code to implement certain specific visualization techniques. See the [unsharp masking example](example_unsharpMasking.md) and the [image edges example](example_imageEdges.md). Further ...
+Visvis now uses a very flexible system for its shading code, that allows replacing arbitrary parts with new pieces of code. This allows for much better code reuse between the different shaders (which have a significant part that is the same). In addition, it allows users to easily embed pieces of GLSL code to implement certain specific visualization techniques. See the [unsharp masking example](example_unsharpMasking) and the [image edges example](example_imageEdges). Further ...
 
-  * There are now five well-defined render styles: 'mip', 'iso', 'edgeray', 'ray' and 'litray'. See the [Texture3D.renderStyle](cls_Texture3D#Texture3D.renderStyle.md) property and the [example](example_volumeRenderStyles.md).
+  * There are now five well-defined render styles: 'mip', 'iso', 'edgeray', 'ray' and 'litray'. See the [Texture3D.renderStyle](cls_Texture3D#Texture3D.renderStyle) property and the [example](example_volumeRenderStyles).
   * Improvements to isosurface volume rendering (smoother surfaces).
   * Volume rendering now works correctly in projective view.
   * Shader code for lighting is now shared between Texture3D and Mesh classes. Both classes now use the blinn-phong light model and can handle multiple light sources.
@@ -98,15 +98,15 @@ Visvis now uses a very flexible system for its shading code, that allows replaci
 
 Motions:
 
-  * Introducing the [MotionMixin](cls_MotionMixin.md) class, that defines a generic API for all Wobjects that have motion. The [MotionDataContainer](cls_MotionDataContainer.md) class uses this API.
-  * There are new classes to specify moving textures: [MotionTexture2D and [cls\_MotionTexture3D MotionTexture3D](cls_MotionTexture2D.md).
+  * Introducing the [MotionMixin](cls_MotionMixin) class, that defines a generic API for all Wobjects that have motion. The [MotionDataContainer](cls_MotionDataContainer) class uses this API.
+  * There are new classes to specify moving textures: [MotionTexture2D and [cls\_MotionTexture3D MotionTexture3D](cls_MotionTexture2D).
 
 
 Meshes:
 
   * Meshes now use the right-hand-rule to determine which side of the face is the front.
   * The vv.processing.lineToMesh function now supports specifying a value for each point.
-  * New functions [meshRead](functions#meshRead.md) and [meshWrite](functions#meshWrite.md). Can read STL, Wavefront .obj files, and a format based on ssdf.
+  * New functions [meshRead](functions#meshRead) and [meshWrite](functions#meshWrite). Can read STL, Wavefront .obj files, and a format based on ssdf.
   * Added stanford bunny model: try `vv.mesh(vv.meshRead('bunny.ssdf'))`.
   * Replaced teapot model with a nicer version that does not show the ugly ridges.
 
@@ -115,8 +115,8 @@ Other changes:
   * Property decorators do not anymore use the evil `settrace` function.
   * Colorbars can now also have labels.
   * More intuitive usage of daspect; it is now a property of the camera (but still accessible via the Axes.daspect property.
-  * Support for boxplot and violin plot (kde), see the [boxplot function](functions#boxplot.md) and the [example](example_statistics.md).
-  * Axes can have a gradient as a background (see the [Axes.bgcolors](cls_Axes#Axes.bgcolors.md) property).
+  * Support for boxplot and violin plot (kde), see the [boxplot function](functions#boxplot) and the [example](example_statistics).
+  * Axes can have a gradient as a background (see the [Axes.bgcolors](cls_Axes#Axes.bgcolors) property).
   * Removed lots of unnecessary imports detected by pyflakes.
   * Lots of other fixes ...
 
@@ -151,7 +151,7 @@ Here's a list of the most notable changes in this release:
 
 Changes to camera system:
   * The cameras are now more explicitly exposed to the user, and are listed on the wiki API page.
-  * Reimplemented the [FlyCamera](cls_FlyCamera.md) so it is much easier to control. Some gaming experience will still help though :) see the [meshes example](http://code.google.com/p/visvis/wiki/example_meshes) for a movie.
+  * Reimplemented the [FlyCamera](cls_FlyCamera) so it is much easier to control. Some gaming experience will still help though :) see the [meshes example](http://code.google.com/p/visvis/wiki/example_meshes) for a movie.
   * Changed camera behavior of axes.daspectAuto. Previously it meant that axes.daspect was ignored. Now it means that axes.daspect is automatically modified by the camera to nicely fit the data on screen.
   * By default, cameras can now be selected using the keyboard by holding ALT and pressing any of the number keys (1,2,3 for Fly, 2D and 3D camera respectively).
   * Made it easier for the user to set a new camera, for example to use a single camera for multiple axes. See the new axes.camera property. This also makes it easier to create a whole new camera class and use that.
@@ -180,7 +180,7 @@ Using new functions movieRead and movieWrite, movies can be imported and exporte
 Furthermore, many docstrings have been improved and so has the script that creates the online API documentation from them. Several examples have been added and all examples are now available via the website (including images and animation).
 
   * Visvis is now BSD-licensed.
-  * Visvis now uses the new pypoints module see [here](points_pypoints.md) for conversion tips.
+  * Visvis now uses the new pypoints module see [here](points_pypoints) for conversion tips.
   * Figure windows show icons for the wx and qt4 backends.
   * Setting a property now automatically invokes a redraw. The same goes for methods that change the appearance of an object.
   * The contents of axes is buffered, such that if nothing has changed, it can be redrawn much faster.

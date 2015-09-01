@@ -4,7 +4,7 @@
 #### <font color='#FFF'>radiobutton</font> ####
 # <font color='#00B'>class RadioButton(parent, text='', fontname=None)</font> #
 
-Inherits from [ToggleButton](cls_ToggleButton.md).
+Inherits from [ToggleButton](cls_ToggleButton).
 
 Inherits from ToggleButton. If pressed upon, sets the state of all sibling RadioButton instances to False, and its own state to True.
 

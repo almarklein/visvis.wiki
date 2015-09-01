@@ -4,7 +4,7 @@
 #### <font color='#FFF'>baseaxis</font> ####
 # <font color='#00B'>class BaseAxis(parent)</font> #
 
-Inherits from [Wobject](cls_Wobject.md).
+Inherits from [Wobject](cls_Wobject).
 
 This is the (abstract) base class for all axis classes, such as the CartesianAxis and PolarAxis.
 
@@ -16,11 +16,11 @@ An Axis object represents the lines, ticks and grid that make up an axis. Not to
 
 **The BaseAxis class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#axisColor.md'>axisColor</a><br /><a href='#gridLineStyle.md'>gridLineStyle</a><br /><a href='#showBox.md'>showBox</a><br /><a href='#showGrid.md'>showGrid</a><br /><a href='#showGridX.md'>showGridX</a><br /><a href='#showGridY.md'>showGridY</a><br /></td>
+<a href='#axisColor'>axisColor</a><br /><a href='#gridLineStyle'>gridLineStyle</a><br /><a href='#showBox'>showBox</a><br /><a href='#showGrid'>showGrid</a><br /><a href='#showGridX'>showGridX</a><br /><a href='#showGridY'>showGridY</a><br /></td>
 <td valign='top'>
-<a href='#showGridZ.md'>showGridZ</a><br /><a href='#showMinorGrid.md'>showMinorGrid</a><br /><a href='#showMinorGridX.md'>showMinorGridX</a><br /><a href='#showMinorGridY.md'>showMinorGridY</a><br /><a href='#showMinorGridZ.md'>showMinorGridZ</a><br /><a href='#tickFontSize.md'>tickFontSize</a><br /></td>
+<a href='#showGridZ'>showGridZ</a><br /><a href='#showMinorGrid'>showMinorGrid</a><br /><a href='#showMinorGridX'>showMinorGridX</a><br /><a href='#showMinorGridY'>showMinorGridY</a><br /><a href='#showMinorGridZ'>showMinorGridZ</a><br /><a href='#tickFontSize'>tickFontSize</a><br /></td>
 <td valign='top'>
-<a href='#xLabel.md'>xLabel</a><br /><a href='#xTicks.md'>xTicks</a><br /><a href='#yLabel.md'>yLabel</a><br /><a href='#yTicks.md'>yTicks</a><br /><a href='#zLabel.md'>zLabel</a><br /><a href='#zTicks.md'>zTicks</a><br /></td>
+<a href='#xLabel'>xLabel</a><br /><a href='#xTicks'>xTicks</a><br /><a href='#yLabel'>yLabel</a><br /><a href='#yTicks'>yTicks</a><br /><a href='#zLabel'>zLabel</a><br /><a href='#zTicks'>zTicks</a><br /></td>
 </tr></table>
 
 

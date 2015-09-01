@@ -4,7 +4,7 @@
 #### <font color='#FFF'>position</font> ####
 # <font color='#00B'>class Position(x,y,w,h, wibject_instance)</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 The position class stores and manages the position of wibjects. Each  wibject has one Position instance associated with it, which can be  obtained (and updated) using its position property.
 
@@ -38,17 +38,17 @@ The method InPixels() returns a (copy) Position object which represents the posi
 
 **The Position class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#absBottom.md'>absBottom</a><br /><a href='#absBottomRight.md'>absBottomRight</a><br /><a href='#absLeft.md'>absLeft</a><br /><a href='#absRight.md'>absRight</a><br /><a href='#absTop.md'>absTop</a><br /><a href='#absTopLeft.md'>absTopLeft</a><br /><a href='#bottom.md'>bottom</a><br /></td>
+<a href='#absBottom'>absBottom</a><br /><a href='#absBottomRight'>absBottomRight</a><br /><a href='#absLeft'>absLeft</a><br /><a href='#absRight'>absRight</a><br /><a href='#absTop'>absTop</a><br /><a href='#absTopLeft'>absTopLeft</a><br /><a href='#bottom'>bottom</a><br /></td>
 <td valign='top'>
-<a href='#bottomRight.md'>bottomRight</a><br /><a href='#h.md'>h</a><br /><a href='#height.md'>height</a><br /><a href='#left.md'>left</a><br /><a href='#right.md'>right</a><br /><a href='#size.md'>size</a><br /><a href='#top.md'>top</a><br /></td>
+<a href='#bottomRight'>bottomRight</a><br /><a href='#h'>h</a><br /><a href='#height'>height</a><br /><a href='#left'>left</a><br /><a href='#right'>right</a><br /><a href='#size'>size</a><br /><a href='#top'>top</a><br /></td>
 <td valign='top'>
-<a href='#topLeft.md'>topLeft</a><br /><a href='#w.md'>w</a><br /><a href='#width.md'>width</a><br /><a href='#x.md'>x</a><br /><a href='#y.md'>y</a><br /></td>
+<a href='#topLeft'>topLeft</a><br /><a href='#w'>w</a><br /><a href='#width'>width</a><br /><a href='#x'>x</a><br /><a href='#y'>y</a><br /></td>
 </tr></table>
 
 **The Position class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Copy.md'>Copy</a><br /><a href='#Correct.md'>Correct</a><br /><a href='#InPixels.md'>InPixels</a><br /><a href='#Set.md'>Set</a><br /></td>
+<a href='#Copy'>Copy</a><br /><a href='#Correct'>Correct</a><br /><a href='#InPixels'>InPixels</a><br /><a href='#Set'>Set</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

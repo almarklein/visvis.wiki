@@ -4,7 +4,7 @@
 #### <font color='#FFF'>basepoints</font> ####
 # <font color='#00B'>class BasePoints</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 
 Abstract class for the Point and Pointset classes. It defines addition, substraction, multiplication and devision for points and pointsets, and it implements some mathematical methods.
@@ -15,7 +15,7 @@ Abstract class for the Point and Pointset classes. It defines addition, substrac
 
 **The BasePoints class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#data.md'>data</a><br /><a href='#ndim.md'>ndim</a><br /></td>
+<a href='#data'>data</a><br /><a href='#ndim'>ndim</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -25,9 +25,9 @@ Abstract class for the Point and Pointset classes. It defines addition, substrac
 **The BasePoints class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#angle.md'>angle</a><br /><a href='#angle2.md'>angle2</a><br /><a href='#copy.md'>copy</a><br /><a href='#cross.md'>cross</a><br /><a href='#distance.md'>distance</a><br /></td>
+<a href='#angle'>angle</a><br /><a href='#angle2'>angle2</a><br /><a href='#copy'>copy</a><br /><a href='#cross'>cross</a><br /><a href='#distance'>distance</a><br /></td>
 <td valign='top'>
-<a href='#dot.md'>dot</a><br /><a href='#norm.md'>norm</a><br /><a href='#normal.md'>normal</a><br /><a href='#normalize.md'>normalize</a><br /><a href='#subtract.md'>subtract</a><br /></td>
+<a href='#dot'>dot</a><br /><a href='#norm'>norm</a><br /><a href='#normal'>normal</a><br /><a href='#normalize'>normalize</a><br /><a href='#subtract'>subtract</a><br /></td>
 <td valign='top'>
 </td>
 </tr></table>

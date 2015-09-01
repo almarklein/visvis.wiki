@@ -4,7 +4,7 @@
 #### <font color='#FFF'>basemapableeditor</font> ####
 # <font color='#00B'>class BaseMapableEditor(parent)</font> #
 
-Inherits from [DraggableBox](cls_DraggableBox.md).
+Inherits from [DraggableBox](cls_DraggableBox).
 
 Base class for widgets that are used to edit the mapable properties of objects: colormap and clim.
 
@@ -15,7 +15,7 @@ Base class for widgets that are used to edit the mapable properties of objects: 
 **The BaseMapableEditor class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#GetMapables.md'>GetMapables</a><br /><a href='#SetMapables.md'>SetMapables</a><br /></td>
+<a href='#GetMapables'>GetMapables</a><br /><a href='#SetMapables'>SetMapables</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

@@ -1,4 +1,4 @@
-[Wibjects](api_wibjectAndWobject.md) and [Wobjects](api_wibjectAndWobject.md) have a few methods you'll probably want to overload when implementing one. These are automatically called.
+[Wibjects](api_wibjectAndWobject) and [Wobjects](api_wibjectAndWobject) have a few methods you'll probably want to overload when implementing one. These are automatically called.
 
   * `OnDraw()` - To draw the object.
   * `OnDrawFast()` - To draw the object faster, when a normal draw would take relatively long.

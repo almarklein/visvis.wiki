@@ -4,7 +4,7 @@
 #### <font color='#FFF'>timer</font> ####
 # <font color='#00B'>class Timer(owner, interval=1000, oneshot=True)</font> #
 
-Inherits from [BaseEvent](cls_BaseEvent.md).
+Inherits from [BaseEvent](cls_BaseEvent).
 
 Timer class. You can bind callbacks to the timer. The timer is  fired when it runs out of time. You can do one-shot runs and  continuous runs.
 
@@ -16,7 +16,7 @@ Setting timer.nolag to True will prevent the timer from falling behind. If the p
 
 **The Timer class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#isRunning.md'>isRunning</a><br /></td>
+<a href='#isRunning'>isRunning</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -26,7 +26,7 @@ Setting timer.nolag to True will prevent the timer from falling behind. If the p
 **The Timer class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Destroy.md'>Destroy</a><br /><a href='#Start.md'>Start</a><br /><a href='#Stop.md'>Stop</a><br /></td>
+<a href='#Destroy'>Destroy</a><br /><a href='#Start'>Start</a><br /><a href='#Stop'>Stop</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

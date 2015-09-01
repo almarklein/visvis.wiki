@@ -4,7 +4,7 @@
 #### <font color='#FFF'>motiontexture2d</font> ####
 # <font color='#00B'>class MotionTexture2D(parent, data)</font> #
 
-Inherits from [Texture2D](cls_Texture2D.md), [MotionMixin](cls_MotionMixin.md).
+Inherits from [Texture2D](cls_Texture2D), [MotionMixin](cls_MotionMixin).
 
 A data type that represents a 2D texture in motion. The given data must be a list of the images that should be shown.
 

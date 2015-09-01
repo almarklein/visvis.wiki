@@ -4,7 +4,7 @@
 #### <font color='#FFF'>threedcamera</font> ####
 # <font color='#00B'>class ThreeDCamera()</font> #
 
-Inherits from [BaseCamera](cls_BaseCamera.md).
+Inherits from [BaseCamera](cls_BaseCamera).
 
 The ThreeDCamera camera is a camera to visualise 3D data.
 
@@ -25,7 +25,7 @@ In contrast to the 2D camera, this camera can be rotated around the data to look
 
 **The ThreeDCamera class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#azimuth.md'>azimuth</a><br /><a href='#elevation.md'>elevation</a><br /><a href='#fov.md'>fov</a><br /><a href='#roll.md'>roll</a><br /></td>
+<a href='#azimuth'>azimuth</a><br /><a href='#elevation'>elevation</a><br /><a href='#fov'>fov</a><br /><a href='#roll'>roll</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -35,7 +35,7 @@ In contrast to the 2D camera, this camera can be rotated around the data to look
 **The ThreeDCamera class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#OnResize.md'>OnResize</a><br /><a href='#Reset.md'>Reset</a><br /><a href='#SetView.md'>SetView</a><br /></td>
+<a href='#OnResize'>OnResize</a><br /><a href='#Reset'>Reset</a><br /><a href='#SetView'>SetView</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

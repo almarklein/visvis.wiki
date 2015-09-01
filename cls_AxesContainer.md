@@ -4,7 +4,7 @@
 #### <font color='#FFF'>axescontainer</font> ####
 # <font color='#00B'>class AxesContainer(parent)</font> #
 
-Inherits from [Box](cls_Box.md).
+Inherits from [Box](cls_Box).
 
 A simple container wibject class to contain one Axes instance. Each Axes in contained in an AxesContainer instance. By default the axes position is expressed in pixel coordinates, while the container's position is expressed in unit coordinates. This  enables advanced positioning of the Axes.
 
@@ -23,7 +23,7 @@ This container is automatically destroyed once the axes is removed.  You can att
 **The AxesContainer class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#GetAxes.md'>GetAxes</a><br /></td>
+<a href='#GetAxes'>GetAxes</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

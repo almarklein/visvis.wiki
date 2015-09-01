@@ -3,7 +3,7 @@
 
 # visvis.Axis(parent) #
 
-Inherits from [Wobject](cls_Wobject.md).
+Inherits from [Wobject](cls_Wobject).
 
 An Axis object represents the lines, ticks and grid that make
 up an axis. Not to be confused with an Axes, which represents

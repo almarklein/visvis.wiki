@@ -4,7 +4,7 @@
 #### <font color='#FFF'>light</font> ####
 # <font color='#00B'>class Light(axes, index)</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 A Light object represents a light source in the scene. It  determines how lit objects (such as Mesh objects) are visualized.
 
@@ -18,9 +18,9 @@ The 0th light source is a directional camera light by default; it shines in the 
 
 **The Light class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#ambient.md'>ambient</a><br /><a href='#color.md'>color</a><br /><a href='#diffuse.md'>diffuse</a><br /><a href='#isCamLight.md'>isCamLight</a><br /></td>
+<a href='#ambient'>ambient</a><br /><a href='#color'>color</a><br /><a href='#diffuse'>diffuse</a><br /><a href='#isCamLight'>isCamLight</a><br /></td>
 <td valign='top'>
-<a href='#isDirectional.md'>isDirectional</a><br /><a href='#isOn.md'>isOn</a><br /><a href='#position.md'>position</a><br /><a href='#specular.md'>specular</a><br /></td>
+<a href='#isDirectional'>isDirectional</a><br /><a href='#isOn'>isOn</a><br /><a href='#position'>position</a><br /><a href='#specular'>specular</a><br /></td>
 <td valign='top'>
 </td>
 </tr></table>
@@ -28,7 +28,7 @@ The 0th light source is a directional camera light by default; it shines in the 
 **The Light class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Off.md'>Off</a><br /><a href='#On.md'>On</a><br /></td>
+<a href='#Off'>Off</a><br /><a href='#On'>On</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

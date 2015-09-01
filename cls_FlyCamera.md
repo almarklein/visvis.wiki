@@ -4,7 +4,7 @@
 #### <font color='#FFF'>flycamera</font> ####
 # <font color='#00B'>class FlyCamera()</font> #
 
-Inherits from [BaseCamera](cls_BaseCamera.md).
+Inherits from [BaseCamera](cls_BaseCamera).
 
 The fly camera provides a fun way to visualise 3D data using an  interaction style that resembles a flight sim.
 
@@ -30,7 +30,7 @@ Viewing:
 
 **The FlyCamera class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#fov.md'>fov</a><br /><a href='#rotation.md'>rotation</a><br /></td>
+<a href='#fov'>fov</a><br /><a href='#rotation'>rotation</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -40,7 +40,7 @@ Viewing:
 **The FlyCamera class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Reset.md'>Reset</a><br /><a href='#SetView.md'>SetView</a><br /></td>
+<a href='#Reset'>Reset</a><br /><a href='#SetView'>SetView</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

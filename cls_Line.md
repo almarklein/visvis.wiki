@@ -4,7 +4,7 @@
 #### <font color='#FFF'>line</font> ####
 # <font color='#00B'>class Line(parent, points)</font> #
 
-Inherits from [Wobject](cls_Wobject.md).
+Inherits from [Wobject](cls_Wobject).
 
 The line class represents a set of points (locations) in world coordinates. This class can draw lines between the points, markers at the point coordinates, or both.
 
@@ -23,9 +23,9 @@ Some video cards simply do not support sprites (seen on ATI).
 
 **The Line class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#alpha.md'>alpha</a><br /><a href='#lc.md'>lc</a><br /><a href='#ls.md'>ls</a><br /><a href='#lw.md'>lw</a><br /><a href='#mc.md'>mc</a><br /></td>
+<a href='#alpha'>alpha</a><br /><a href='#lc'>lc</a><br /><a href='#ls'>ls</a><br /><a href='#lw'>lw</a><br /><a href='#mc'>mc</a><br /></td>
 <td valign='top'>
-<a href='#mec.md'>mec</a><br /><a href='#mew.md'>mew</a><br /><a href='#ms.md'>ms</a><br /><a href='#mw.md'>mw</a><br /><a href='#points.md'>points</a><br /></td>
+<a href='#mec'>mec</a><br /><a href='#mew'>mew</a><br /><a href='#ms'>ms</a><br /><a href='#mw'>mw</a><br /><a href='#points'>points</a><br /></td>
 <td valign='top'>
 </td>
 </tr></table>
@@ -33,7 +33,7 @@ Some video cards simply do not support sprites (seen on ATI).
 **The Line class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#SetPoints.md'>SetPoints</a><br /><a href='#SetXdata.md'>SetXdata</a><br /><a href='#SetYdata.md'>SetYdata</a><br /><a href='#SetZdata.md'>SetZdata</a><br /></td>
+<a href='#SetPoints'>SetPoints</a><br /><a href='#SetXdata'>SetXdata</a><br /><a href='#SetYdata'>SetYdata</a><br /><a href='#SetZdata'>SetZdata</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

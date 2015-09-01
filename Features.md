@@ -1,13 +1,13 @@
 Visvis supports the following world objects:
 
-  * [plot()](functions#plot.md) creates a (lines+markers) in 2D and 3D ([Line](cls_Line.md) object).
-  * [imshow()](functions#imshow.md) creates a 2D grayscale and color image ([Texture2D](cls_Texture2D.md) object).
-  * [volshow()](functions#volshow.md) creates a rendered 3D volumes, which can be rendered using several different styles ([Texture3D](cls_Texture3D.md) object).
-  * Several functions create polygonal meshes and surfaces ([Mesh](cls_Mesh.md) object).
-  * [polarplot()](functions#polarplot.md) for log-polar plots.
-  * [bar3()](functions#bar3.md) creates  a 3D bar chart.
-  * The [MotionDataContainer](cls_MotionDataContainer.md) class can be used to visualize animated data.
-  * The [Text](cls_Text.md) class displays text at a certain position in world coordinates. The font size is expressed in screen coordinates though.
+  * [plot()](functions#plot) creates a (lines+markers) in 2D and 3D ([Line](cls_Line) object).
+  * [imshow()](functions#imshow) creates a 2D grayscale and color image ([Texture2D](cls_Texture2D) object).
+  * [volshow()](functions#volshow) creates a rendered 3D volumes, which can be rendered using several different styles ([Texture3D](cls_Texture3D) object).
+  * Several functions create polygonal meshes and surfaces ([Mesh](cls_Mesh) object).
+  * [polarplot()](functions#polarplot) for log-polar plots.
+  * [bar3()](functions#bar3) creates  a 3D bar chart.
+  * The [MotionDataContainer](cls_MotionDataContainer) class can be used to visualize animated data.
+  * The [Text](cls_Text) class displays text at a certain position in world coordinates. The font size is expressed in screen coordinates though.
 
 
 Visvis ...

@@ -4,7 +4,7 @@
 #### <font color='#FFF'>mouseevent</font> ####
 # <font color='#00B'>class MouseEvent(owner)</font> #
 
-Inherits from [BaseEvent](cls_BaseEvent.md).
+Inherits from [BaseEvent](cls_BaseEvent).
 
 A MouseEvent is an event for things that happen  with the mouse.
 
@@ -14,7 +14,7 @@ A MouseEvent is an event for things that happen  with the mouse.
 
 **The MouseEvent class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#absx.md'>absx</a><br /><a href='#absy.md'>absy</a><br /><a href='#button.md'>button</a><br /><a href='#x.md'>x</a><br /><a href='#x2d.md'>x2d</a><br /><a href='#y.md'>y</a><br /><a href='#y2d.md'>y2d</a><br /></td>
+<a href='#absx'>absx</a><br /><a href='#absy'>absy</a><br /><a href='#button'>button</a><br /><a href='#x'>x</a><br /><a href='#x2d'>x2d</a><br /><a href='#y'>y</a><br /><a href='#y2d'>y2d</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -24,7 +24,7 @@ A MouseEvent is an event for things that happen  with the mouse.
 **The MouseEvent class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Set.md'>Set</a><br /></td>
+<a href='#Set'>Set</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

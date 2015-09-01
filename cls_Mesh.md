@@ -4,7 +4,7 @@
 #### <font color='#FFF'>mesh</font> ####
 # <font color='#00B'>class Mesh(parent, vertices, faces=None, normals=None, values=None, verticesPerFace=3)</font> #
 
-Inherits from [Wobject](cls_Wobject.md), [BaseMesh](cls_BaseMesh.md), [Colormapable](cls_Colormapable.md).
+Inherits from [Wobject](cls_Wobject), [BaseMesh](cls_BaseMesh), [Colormapable](cls_Colormapable).
 
 A mesh is a generic object to visualize a 3D object made up of  polygons. These polygons can be triangles or quads. The mesh is affected by lighting and its material properties can be  changed using properties. The reference color and shading can be set individually for the faces and edges (using the faceColor, edgeColor, faceShading and edgeShading properties).
 
@@ -23,17 +23,17 @@ The texture color is multiplied after the ambient and diffuse lighting calculati
 
 **The Mesh class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#ambient.md'>ambient</a><br /><a href='#ambientAndDiffuse.md'>ambientAndDiffuse</a><br /><a href='#cullFaces.md'>cullFaces</a><br /><a href='#diffuse.md'>diffuse</a><br /><a href='#edgeColor.md'>edgeColor</a><br /></td>
+<a href='#ambient'>ambient</a><br /><a href='#ambientAndDiffuse'>ambientAndDiffuse</a><br /><a href='#cullFaces'>cullFaces</a><br /><a href='#diffuse'>diffuse</a><br /><a href='#edgeColor'>edgeColor</a><br /></td>
 <td valign='top'>
-<a href='#edgeShader.md'>edgeShader</a><br /><a href='#edgeShading.md'>edgeShading</a><br /><a href='#emission.md'>emission</a><br /><a href='#faceColor.md'>faceColor</a><br /><a href='#faceShader.md'>faceShader</a><br /></td>
+<a href='#edgeShader'>edgeShader</a><br /><a href='#edgeShading'>edgeShading</a><br /><a href='#emission'>emission</a><br /><a href='#faceColor'>faceColor</a><br /><a href='#faceShader'>faceShader</a><br /></td>
 <td valign='top'>
-<a href='#faceShading.md'>faceShading</a><br /><a href='#shapeShader.md'>shapeShader</a><br /><a href='#shininess.md'>shininess</a><br /><a href='#specular.md'>specular</a><br /><a href='#useNativeShading.md'>useNativeShading</a><br /></td>
+<a href='#faceShading'>faceShading</a><br /><a href='#shapeShader'>shapeShader</a><br /><a href='#shininess'>shininess</a><br /><a href='#specular'>specular</a><br /><a href='#useNativeShading'>useNativeShading</a><br /></td>
 </tr></table>
 
 **The Mesh class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#SetTexture.md'>SetTexture</a><br /></td>
+<a href='#SetTexture'>SetTexture</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

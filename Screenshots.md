@@ -13,7 +13,7 @@ Martin Laloux is testing the use of visvis in Quantum GIS (http://www.qgis.org/)
 
 ---
 
-An example of the [ColormapEditor](cls_ColormapEditor.md) in action:
+An example of the [ColormapEditor](cls_ColormapEditor) in action:
 
 ![http://wiki.visvis.googlecode.com/hg/images/mip1.png](http://wiki.visvis.googlecode.com/hg/images/mip1.png)
 

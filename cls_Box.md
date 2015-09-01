@@ -4,7 +4,7 @@
 #### <font color='#FFF'>box</font> ####
 # <font color='#00B'>class Box(parent)</font> #
 
-Inherits from [Wibject](cls_Wibject.md).
+Inherits from [Wibject](cls_Wibject).
 
 A simple, multi-purpose, rectangle object. It implements functionality to draw itself. Most wibjects will actually inherit from Box, rather than from Wibject.
 
@@ -14,7 +14,7 @@ A simple, multi-purpose, rectangle object. It implements functionality to draw i
 
 **The Box class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#edgeColor.md'>edgeColor</a><br /><a href='#edgeWidth.md'>edgeWidth</a><br /></td>
+<a href='#edgeColor'>edgeColor</a><br /><a href='#edgeWidth'>edgeWidth</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

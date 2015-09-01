@@ -4,7 +4,7 @@
 #### <font color='#FFF'>orientationforwobjects_mixclass</font> ####
 # <font color='#00B'>class OrientationForWobjects_mixClass()</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 This class can be mixed with a wobject class to enable easy  orientation of the objects in space. It makes use of the  tranformation list that each wobject has.
 
@@ -16,7 +16,7 @@ The functionality provided by this class is not made part of the Wobject class b
 
 **The OrientationForWobjects\_mixClass class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#direction.md'>direction</a><br /><a href='#rotation.md'>rotation</a><br /><a href='#scaling.md'>scaling</a><br /><a href='#translation.md'>translation</a><br /></td>
+<a href='#direction'>direction</a><br /><a href='#rotation'>rotation</a><br /><a href='#scaling'>scaling</a><br /><a href='#translation'>translation</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

@@ -4,7 +4,7 @@
 #### <font color='#FFF'>basefigure</font> ####
 # <font color='#00B'>class BaseFigure()</font> #
 
-Inherits from [\_BaseFigure](cls__BaseFigure.md).
+Inherits from [\_BaseFigure](cls__BaseFigure).
 
 Abstract class representing the root of all wibjects.
 
@@ -20,9 +20,9 @@ A Figure can be created with the function vv.figure() or vv.gcf().
 
 **The BaseFigure class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#currentAxes.md'>currentAxes</a><br /><a href='#enableUserInteraction.md'>enableUserInteraction</a><br /><a href='#eventAfterDraw.md'>eventAfterDraw</a><br /><a href='#eventClose.md'>eventClose</a><br /><a href='#mousepos.md'>mousepos</a><br /><a href='#nr.md'>nr</a><br /></td>
+<a href='#currentAxes'>currentAxes</a><br /><a href='#enableUserInteraction'>enableUserInteraction</a><br /><a href='#eventAfterDraw'>eventAfterDraw</a><br /><a href='#eventClose'>eventClose</a><br /><a href='#mousepos'>mousepos</a><br /><a href='#nr'>nr</a><br /></td>
 <td valign='top'>
-<a href='#parent.md'>parent</a><br /><a href='#position.md'>position</a><br /><a href='#relativeFontSize.md'>relativeFontSize</a><br /><a href='#title.md'>title</a><br /><a href='#underMouse.md'>underMouse</a><br /></td>
+<a href='#parent'>parent</a><br /><a href='#position'>position</a><br /><a href='#relativeFontSize'>relativeFontSize</a><br /><a href='#title'>title</a><br /><a href='#underMouse'>underMouse</a><br /></td>
 <td valign='top'>
 </td>
 </tr></table>
@@ -30,7 +30,7 @@ A Figure can be created with the function vv.figure() or vv.gcf().
 **The BaseFigure class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Clear.md'>Clear</a><br /><a href='#Destroy.md'>Destroy</a><br /><a href='#Draw.md'>Draw</a><br /><a href='#DrawNow.md'>DrawNow</a><br /><a href='#MakeCurrent.md'>MakeCurrent</a><br /><a href='#OnDraw.md'>OnDraw</a><br /></td>
+<a href='#Clear'>Clear</a><br /><a href='#Destroy'>Destroy</a><br /><a href='#Draw'>Draw</a><br /><a href='#DrawNow'>DrawNow</a><br /><a href='#MakeCurrent'>MakeCurrent</a><br /><a href='#OnDraw'>OnDraw</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

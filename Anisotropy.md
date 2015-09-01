@@ -4,4 +4,4 @@ Visvis provides two methods to visualize anisotropic data. The first (simple but
 
 The second (beautiful) method is to use the vv.Aarray class. It inherits from np.ndarray but implements methods to deal with anisotropy. Visvis recognizes when the data to visualize is an Aarray and will stretch (and translate) the texture according to its Aarray.sampling and Aarray.origin properties. Note that this means that scene itself is not stretched.
 
-See the [anisotropicData](example_anisotropicData.md) and [anisotropicData2](example_anisotropicData2.md) examples.
+See the [anisotropicData](example_anisotropicData) and [anisotropicData2](example_anisotropicData2) examples.

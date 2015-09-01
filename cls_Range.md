@@ -4,7 +4,7 @@
 #### <font color='#FFF'>range</font> ####
 # <font color='#00B'>class Range(min=0, max=0)</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 Represents a range (a minimum and a maximum ). Can also be instantiated using a tuple.
 
@@ -16,7 +16,7 @@ If max is set smaller than min, the min and max are flipped.
 
 **The Range class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#max.md'>max</a><br /><a href='#min.md'>min</a><br /></td>
+<a href='#max'>max</a><br /><a href='#min'>min</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -26,7 +26,7 @@ If max is set smaller than min, the min and max are flipped.
 **The Range class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Set.md'>Set</a><br /></td>
+<a href='#Set'>Set</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

@@ -4,7 +4,7 @@
 #### <font color='#FFF'>basecamera</font> ####
 # <font color='#00B'>class BaseCamera()</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 Abstract camera class. A camera represents both the camera model and the interaction style.
 
@@ -14,7 +14,7 @@ Abstract camera class. A camera represents both the camera model and the interac
 
 **The BaseCamera class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#axes.md'>axes</a><br /><a href='#axeses.md'>axeses</a><br /><a href='#daspect.md'>daspect</a><br /><a href='#daspectNormalized.md'>daspectNormalized</a><br /><a href='#loc.md'>loc</a><br /><a href='#zoom.md'>zoom</a><br /></td>
+<a href='#axes'>axes</a><br /><a href='#axeses'>axeses</a><br /><a href='#daspect'>daspect</a><br /><a href='#daspectNormalized'>daspectNormalized</a><br /><a href='#loc'>loc</a><br /><a href='#zoom'>zoom</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -24,7 +24,7 @@ Abstract camera class. A camera represents both the camera model and the interac
 **The BaseCamera class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#GetViewParams.md'>GetViewParams</a><br /><a href='#Reset.md'>Reset</a><br /><a href='#ScreenToWorld.md'>ScreenToWorld</a><br /><a href='#SetLimits.md'>SetLimits</a><br /><a href='#SetView.md'>SetView</a><br /><a href='#SetViewParams.md'>SetViewParams</a><br /></td>
+<a href='#GetViewParams'>GetViewParams</a><br /><a href='#Reset'>Reset</a><br /><a href='#ScreenToWorld'>ScreenToWorld</a><br /><a href='#SetLimits'>SetLimits</a><br /><a href='#SetView'>SetView</a><br /><a href='#SetViewParams'>SetViewParams</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

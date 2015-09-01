@@ -4,7 +4,7 @@
 #### <font color='#FFF'>baseobject</font> ####
 # <font color='#00B'>class BaseObject(parent)</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 The base class for wibjects and wobjects. Instances of classes inherited from this class represent  something that can be drawn.
 
@@ -16,9 +16,9 @@ Wibjects and wobjects can have children and have a parent  (which can be None in
 
 **The BaseObject class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#children.md'>children</a><br /><a href='#eventDoubleClick.md'>eventDoubleClick</a><br /><a href='#eventEnter.md'>eventEnter</a><br /><a href='#eventKeyDown.md'>eventKeyDown</a><br /><a href='#eventKeyUp.md'>eventKeyUp</a><br /><a href='#eventLeave.md'>eventLeave</a><br /><a href='#eventMotion.md'>eventMotion</a><br /></td>
+<a href='#children'>children</a><br /><a href='#eventDoubleClick'>eventDoubleClick</a><br /><a href='#eventEnter'>eventEnter</a><br /><a href='#eventKeyDown'>eventKeyDown</a><br /><a href='#eventKeyUp'>eventKeyUp</a><br /><a href='#eventLeave'>eventLeave</a><br /><a href='#eventMotion'>eventMotion</a><br /></td>
 <td valign='top'>
-<a href='#eventMouseDown.md'>eventMouseDown</a><br /><a href='#eventMouseUp.md'>eventMouseUp</a><br /><a href='#eventScroll.md'>eventScroll</a><br /><a href='#hitTest.md'>hitTest</a><br /><a href='#parent.md'>parent</a><br /><a href='#visible.md'>visible</a><br /></td>
+<a href='#eventMouseDown'>eventMouseDown</a><br /><a href='#eventMouseUp'>eventMouseUp</a><br /><a href='#eventScroll'>eventScroll</a><br /><a href='#hitTest'>hitTest</a><br /><a href='#parent'>parent</a><br /><a href='#visible'>visible</a><br /></td>
 <td valign='top'>
 </td>
 </tr></table>
@@ -26,11 +26,11 @@ Wibjects and wobjects can have children and have a parent  (which can be None in
 **The BaseObject class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Destroy.md'>Destroy</a><br /><a href='#DestroyGl.md'>DestroyGl</a><br /><a href='#Draw.md'>Draw</a><br /><a href='#FindObjects.md'>FindObjects</a><br /></td>
+<a href='#Destroy'>Destroy</a><br /><a href='#DestroyGl'>DestroyGl</a><br /><a href='#Draw'>Draw</a><br /><a href='#FindObjects'>FindObjects</a><br /></td>
 <td valign='top'>
-<a href='#GetFigure.md'>GetFigure</a><br /><a href='#GetWeakref.md'>GetWeakref</a><br /><a href='#OnDestroy.md'>OnDestroy</a><br /><a href='#OnDestroyGl.md'>OnDestroyGl</a><br /></td>
+<a href='#GetFigure'>GetFigure</a><br /><a href='#GetWeakref'>GetWeakref</a><br /><a href='#OnDestroy'>OnDestroy</a><br /><a href='#OnDestroyGl'>OnDestroyGl</a><br /></td>
 <td valign='top'>
-<a href='#OnDraw.md'>OnDraw</a><br /><a href='#OnDrawFast.md'>OnDrawFast</a><br /><a href='#OnDrawScreen.md'>OnDrawScreen</a><br /><a href='#OnDrawShape.md'>OnDrawShape</a><br /></td>
+<a href='#OnDraw'>OnDraw</a><br /><a href='#OnDrawFast'>OnDrawFast</a><br /><a href='#OnDrawScreen'>OnDrawScreen</a><br /><a href='#OnDrawShape'>OnDrawShape</a><br /></td>
 </tr></table>
 
 

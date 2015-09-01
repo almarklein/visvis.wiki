@@ -4,7 +4,7 @@
 #### <font color='#FFF'>text</font> ####
 # <font color='#00B'>class Text(parent, text='', x=0, y=0, z=0, fontName=None, fontSize=9, color='k')</font> #
 
-Inherits from [Wobject](cls_Wobject.md), [BaseText](cls_BaseText.md).
+Inherits from [Wobject](cls_Wobject), [BaseText](cls_BaseText).
 
 A wobject representing a string of characters. The text has  a certain position in the scene. The fontname can be 'mono', 'sans' or 'serif'. If not given, the vv.settings.defaultFontName is used.
 
@@ -14,7 +14,7 @@ A wobject representing a string of characters. The text has  a certain position 
 
 **The Text class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#x.md'>x</a><br /><a href='#y.md'>y</a><br /><a href='#z.md'>z</a><br /></td>
+<a href='#x'>x</a><br /><a href='#y'>y</a><br /><a href='#z'>z</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

@@ -4,7 +4,7 @@
 #### <font color='#FFF'>eventscroll</font> ####
 # <font color='#00B'>class EventScroll(owner)</font> #
 
-Inherits from [MouseEvent](cls_MouseEvent.md).
+Inherits from [MouseEvent](cls_MouseEvent).
 
 Fired when the scroll wheel is used while over the object, or on any of its children and not being handled. The value of the button property is  undefined for this event. The amount of scrolling is available as the horizontalSteps and verticalSteps properties.
 
@@ -14,7 +14,7 @@ Fired when the scroll wheel is used while over the object, or on any of its chil
 
 **The EventScroll class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#horizontalSteps.md'>horizontalSteps</a><br /><a href='#verticalSteps.md'>verticalSteps</a><br /></td>
+<a href='#horizontalSteps'>horizontalSteps</a><br /><a href='#verticalSteps'>verticalSteps</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -24,7 +24,7 @@ Fired when the scroll wheel is used while over the object, or on any of its chil
 **The EventScroll class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Set.md'>Set</a><br /></td>
+<a href='#Set'>Set</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

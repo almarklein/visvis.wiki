@@ -4,7 +4,7 @@
 #### <font color='#FFF'>basetext</font> ####
 # <font color='#00B'>class BaseText(text='', fontName=None, fontSize=9, color='k')</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 Base object for the Text wobject and Label wibject. fontname may be 'mono', 'sans', 'serif' or None, in which case the vv.settings.defaultFontName is used.
 
@@ -12,9 +12,9 @@ Base object for the Text wobject and Label wibject. fontname may be 'mono', 'san
 
 **The BaseText class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#fontName.md'>fontName</a><br /><a href='#fontSize.md'>fontSize</a><br /><a href='#halign.md'>halign</a><br /><a href='#text.md'>text</a><br /></td>
+<a href='#fontName'>fontName</a><br /><a href='#fontSize'>fontSize</a><br /><a href='#halign'>halign</a><br /><a href='#text'>text</a><br /></td>
 <td valign='top'>
-<a href='#textAngle.md'>textAngle</a><br /><a href='#textColor.md'>textColor</a><br /><a href='#textSpacing.md'>textSpacing</a><br /><a href='#valign.md'>valign</a><br /></td>
+<a href='#textAngle'>textAngle</a><br /><a href='#textColor'>textColor</a><br /><a href='#textSpacing'>textSpacing</a><br /><a href='#valign'>valign</a><br /></td>
 <td valign='top'>
 </td>
 </tr></table>
@@ -22,7 +22,7 @@ Base object for the Text wobject and Label wibject. fontname may be 'mono', 'san
 **The BaseText class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#GetVertexLimits.md'>GetVertexLimits</a><br /><a href='#Invalidate.md'>Invalidate</a><br /><a href='#UpdatePosition.md'>UpdatePosition</a><br /></td>
+<a href='#GetVertexLimits'>GetVertexLimits</a><br /><a href='#Invalidate'>Invalidate</a><br /><a href='#UpdatePosition'>UpdatePosition</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

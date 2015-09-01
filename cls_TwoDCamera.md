@@ -4,7 +4,7 @@
 #### <font color='#FFF'>twodcamera</font> ####
 # <font color='#00B'>class TwoDCamera()</font> #
 
-Inherits from [BaseCamera](cls_BaseCamera.md).
+Inherits from [BaseCamera](cls_BaseCamera).
 
 The default camera for viewing 2D data.
 
@@ -21,7 +21,7 @@ This camera uses orthografic projection and looks down the z-axis from inifinitl
 **The TwoDCamera class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#OnResize.md'>OnResize</a><br /><a href='#Reset.md'>Reset</a><br /><a href='#SetView.md'>SetView</a><br /></td>
+<a href='#OnResize'>OnResize</a><br /><a href='#Reset'>Reset</a><br /><a href='#SetView'>SetView</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

@@ -4,7 +4,7 @@
 #### <font color='#FFF'>basetexture</font> ####
 # <font color='#00B'>class BaseTexture(parent, data)</font> #
 
-Inherits from [Wobject](cls_Wobject.md), [Colormapable](cls_Colormapable.md).
+Inherits from [Wobject](cls_Wobject), [Colormapable](cls_Colormapable).
 
 Base texture class for visvis 2D and 3D textures.
 
@@ -14,7 +14,7 @@ Base texture class for visvis 2D and 3D textures.
 
 **The BaseTexture class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#interpolate.md'>interpolate</a><br /><a href='#shader.md'>shader</a><br /></td>
+<a href='#interpolate'>interpolate</a><br /><a href='#shader'>shader</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -24,7 +24,7 @@ Base texture class for visvis 2D and 3D textures.
 **The BaseTexture class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Refresh.md'>Refresh</a><br /><a href='#SetClim.md'>SetClim</a><br /><a href='#SetData.md'>SetData</a><br /></td>
+<a href='#Refresh'>Refresh</a><br /><a href='#SetClim'>SetClim</a><br /><a href='#SetData'>SetData</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

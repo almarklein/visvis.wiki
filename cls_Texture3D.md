@@ -4,7 +4,7 @@
 #### <font color='#FFF'>texture3d</font> ####
 # <font color='#00B'>class Texture3D(parent, data, renderStyle='mip')</font> #
 
-Inherits from [BaseTexture](cls_BaseTexture.md).
+Inherits from [BaseTexture](cls_BaseTexture).
 
 A data type that represents structured data in three dimensions (a volume).
 
@@ -18,7 +18,7 @@ Texture3D objects can be created with the function vv.volshow().
 
 **The Texture3D class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#isoThreshold.md'>isoThreshold</a><br /><a href='#renderStyle.md'>renderStyle</a><br /></td>
+<a href='#isoThreshold'>isoThreshold</a><br /><a href='#renderStyle'>renderStyle</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

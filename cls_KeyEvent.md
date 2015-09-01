@@ -4,7 +4,7 @@
 #### <font color='#FFF'>keyevent</font> ####
 # <font color='#00B'>class KeyEvent(owner)</font> #
 
-Inherits from [BaseEvent](cls_BaseEvent.md).
+Inherits from [BaseEvent](cls_BaseEvent).
 
 A KeyEvent event is an event for things that happen with the keyboard.
 
@@ -14,7 +14,7 @@ A KeyEvent event is an event for things that happen with the keyboard.
 
 **The KeyEvent class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#key.md'>key</a><br /><a href='#text.md'>text</a><br /></td>
+<a href='#key'>key</a><br /><a href='#text'>text</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -24,7 +24,7 @@ A KeyEvent event is an event for things that happen with the keyboard.
 **The KeyEvent class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Set.md'>Set</a><br /></td>
+<a href='#Set'>Set</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

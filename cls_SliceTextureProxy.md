@@ -4,7 +4,7 @@
 #### <font color='#FFF'>slicetextureproxy</font> ####
 # <font color='#00B'>class SliceTextureProxy(<code>*</code>sliceTextures)</font> #
 
-Inherits from [Wobject](cls_Wobject.md), [Colormapable](cls_Colormapable.md).
+Inherits from [Wobject](cls_Wobject), [Colormapable](cls_Colormapable).
 
 A proxi class for multiple SliceTexture instances. By making them children of an instance of this class, their properties can be  changed simultaneously.
 
@@ -16,7 +16,7 @@ This makes it possible to call volshow() and stay agnostic of how the volume is 
 
 **The SliceTextureProxy class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#axis.md'>axis</a><br /><a href='#edgeColor.md'>edgeColor</a><br /><a href='#edgeColor2.md'>edgeColor2</a><br /><a href='#index.md'>index</a><br /><a href='#interpolate.md'>interpolate</a><br /><a href='#isoThreshold.md'>isoThreshold</a><br /><a href='#renderStyle.md'>renderStyle</a><br /></td>
+<a href='#axis'>axis</a><br /><a href='#edgeColor'>edgeColor</a><br /><a href='#edgeColor2'>edgeColor2</a><br /><a href='#index'>index</a><br /><a href='#interpolate'>interpolate</a><br /><a href='#isoThreshold'>isoThreshold</a><br /><a href='#renderStyle'>renderStyle</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

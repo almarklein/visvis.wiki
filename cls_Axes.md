@@ -4,7 +4,7 @@
 #### <font color='#FFF'>axes</font> ####
 # <font color='#00B'>class Axes(parent, axisClass=None)</font> #
 
-Inherits from [Wibject](cls_Wibject.md).
+Inherits from [Wibject](cls_Wibject).
 
 An Axes instance represents the scene with a local coordinate system  in which wobjects can be drawn. It has various properties to influence  the appearance of the scene, such as aspect ratio and lighting.
 
@@ -22,17 +22,17 @@ An Axes can be created with the function vv.subplot() or vv.gca().
 
 **The Axes class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#axis.md'>axis</a><br /><a href='#axisType.md'>axisType</a><br /><a href='#bgcolors.md'>bgcolors</a><br /><a href='#camera.md'>camera</a><br /><a href='#cameraType.md'>cameraType</a><br /><a href='#daspect.md'>daspect</a><br /></td>
+<a href='#axis'>axis</a><br /><a href='#axisType'>axisType</a><br /><a href='#bgcolors'>bgcolors</a><br /><a href='#camera'>camera</a><br /><a href='#cameraType'>cameraType</a><br /><a href='#daspect'>daspect</a><br /></td>
 <td valign='top'>
-<a href='#daspectAuto.md'>daspectAuto</a><br /><a href='#daspectNormalized.md'>daspectNormalized</a><br /><a href='#legend.md'>legend</a><br /><a href='#legendWibject.md'>legendWibject</a><br /><a href='#light0.md'>light0</a><br /><a href='#lights.md'>lights</a><br /></td>
+<a href='#daspectAuto'>daspectAuto</a><br /><a href='#daspectNormalized'>daspectNormalized</a><br /><a href='#legend'>legend</a><br /><a href='#legendWibject'>legendWibject</a><br /><a href='#light0'>light0</a><br /><a href='#lights'>lights</a><br /></td>
 <td valign='top'>
-<a href='#motionBlur.md'>motionBlur</a><br /><a href='#mousepos.md'>mousepos</a><br /><a href='#useBuffer.md'>useBuffer</a><br /><a href='#wobjects.md'>wobjects</a><br /></td>
+<a href='#motionBlur'>motionBlur</a><br /><a href='#mousepos'>mousepos</a><br /><a href='#useBuffer'>useBuffer</a><br /><a href='#wobjects'>wobjects</a><br /></td>
 </tr></table>
 
 **The Axes class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Clear.md'>Clear</a><br /><a href='#Draw.md'>Draw</a><br /><a href='#GetLimits.md'>GetLimits</a><br /><a href='#GetView.md'>GetView</a><br /><a href='#MakeCurrent.md'>MakeCurrent</a><br /><a href='#SetLimits.md'>SetLimits</a><br /><a href='#SetView.md'>SetView</a><br /></td>
+<a href='#Clear'>Clear</a><br /><a href='#Draw'>Draw</a><br /><a href='#GetLimits'>GetLimits</a><br /><a href='#GetView'>GetView</a><br /><a href='#MakeCurrent'>MakeCurrent</a><br /><a href='#SetLimits'>SetLimits</a><br /><a href='#SetView'>SetView</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -51,7 +51,7 @@ An Axes can be created with the function vv.subplot() or vv.gca().
 
 > Get the axis object associated with this axes.  A new instance is created if it does not yet exist. This object can be used to change the appearance of the axis (tickmarks, labels, grid, etc.).
 
-> See also the [Axis class](cls_BaseAxis.md).
+> See also the [Axis class](cls_BaseAxis).
 
 
 

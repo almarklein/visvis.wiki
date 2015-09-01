@@ -4,7 +4,7 @@
 #### <font color='#FFF'>eventkeyup</font> ####
 # <font color='#00B'>class EventKeyUp(owner)</font> #
 
-Inherits from [KeyEvent](cls_KeyEvent.md).
+Inherits from [KeyEvent](cls_KeyEvent).
 
 Fired when a key is released while the figure is active.
 

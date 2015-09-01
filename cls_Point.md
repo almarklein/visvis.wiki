@@ -4,7 +4,7 @@
 #### <font color='#FFF'>point</font> ####
 # <font color='#00B'>class Point(x,y,<code>[</code>z,<code>[</code>...])</font> #
 
-Inherits from [BasePoints](cls_BasePoints.md).
+Inherits from [BasePoints](cls_BasePoints).
 
 Represents a point or vector (of any dimension).
 
@@ -28,7 +28,7 @@ p2 = p2.normalize() # make unit length
 
 **The Point class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#data.md'>data</a><br /><a href='#x.md'>x</a><br /><a href='#xi.md'>xi</a><br /><a href='#y.md'>y</a><br /><a href='#yi.md'>yi</a><br /><a href='#z.md'>z</a><br /><a href='#zi.md'>zi</a><br /></td>
+<a href='#data'>data</a><br /><a href='#x'>x</a><br /><a href='#xi'>xi</a><br /><a href='#y'>y</a><br /><a href='#yi'>yi</a><br /><a href='#z'>z</a><br /><a href='#zi'>zi</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -38,7 +38,7 @@ p2 = p2.normalize() # make unit length
 **The Point class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#copy.md'>copy</a><br /></td>
+<a href='#copy'>copy</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

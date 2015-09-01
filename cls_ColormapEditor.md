@@ -4,7 +4,7 @@
 #### <font color='#FFF'>colormapeditor</font> ####
 # <font color='#00B'>class ColormapEditor(parent <code>*</code>args)</font> #
 
-Inherits from [BaseMapableEditor](cls_BaseMapableEditor.md).
+Inherits from [BaseMapableEditor](cls_BaseMapableEditor).
 
 A wibject to edit colormaps.
 

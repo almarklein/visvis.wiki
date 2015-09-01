@@ -4,7 +4,7 @@
 #### <font color='#FFF'>motionmixin</font> ####
 # <font color='#00B'>class MotionMixin(axes)</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 A generic class that represents a wobject that has motion.
 
@@ -16,7 +16,7 @@ Inheriting classes should implement `_`GetMotionCount() and  `_`SetMotionIndex(i
 
 **The MotionMixin class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#motionCount.md'>motionCount</a><br /><a href='#motionIndex.md'>motionIndex</a><br /><a href='#motionIsCyclic.md'>motionIsCyclic</a><br /><a href='#motionSplineType.md'>motionSplineType</a><br /></td>
+<a href='#motionCount'>motionCount</a><br /><a href='#motionIndex'>motionIndex</a><br /><a href='#motionIsCyclic'>motionIsCyclic</a><br /><a href='#motionSplineType'>motionSplineType</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -26,7 +26,7 @@ Inheriting classes should implement `_`GetMotionCount() and  `_`SetMotionIndex(i
 **The MotionMixin class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#MotionPlay.md'>MotionPlay</a><br /><a href='#MotionStop.md'>MotionStop</a><br /></td>
+<a href='#MotionPlay'>MotionPlay</a><br /><a href='#MotionStop'>MotionStop</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

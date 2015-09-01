@@ -4,7 +4,7 @@
 #### <font color='#FFF'>togglebutton</font> ####
 # <font color='#00B'>class ToggleButton(parent, text='', fontname=None)</font> #
 
-Inherits from [PushButton](cls_PushButton.md).
+Inherits from [PushButton](cls_PushButton).
 
 Inherits from PushButton. This button can be set on and off by clicking on it, or by using it's property "state". The on state is indicated by making the edge thicker. The event eventStateChanged is fired when its state is changed.
 
@@ -14,7 +14,7 @@ Inherits from PushButton. This button can be set on and off by clicking on it, o
 
 **The ToggleButton class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#eventStateChanged.md'>eventStateChanged</a><br /><a href='#state.md'>state</a><br /></td>
+<a href='#eventStateChanged'>eventStateChanged</a><br /><a href='#state'>state</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

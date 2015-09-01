@@ -4,7 +4,7 @@
 #### <font color='#FFF'>motiontexture3d</font> ####
 # <font color='#00B'>class MotionTexture3D</font> #
 
-Inherits from [Texture3D](cls_Texture3D.md), [MotionMixin](cls_MotionMixin.md).
+Inherits from [Texture3D](cls_Texture3D), [MotionMixin](cls_MotionMixin).
 
 MotionTexture2D(parent, data)
 

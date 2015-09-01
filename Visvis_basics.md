@@ -12,13 +12,13 @@ Visvis shares quite a bit of functionality with both [Matplotlib](http://matplot
 
 ### Object oriented design ###
 
-Visvis has a strong object oriented design and employs a parental structure. The root of this structure is the [figure](cls_BaseFigure.md) object. Children of this object can be all sorts of widget objects (or [Wibjects](cls_Wibject.md)), which can again contain other widgets. The parental structure can be changed on the fly using the `parent` property, making it easy to build a tree structure of objects, or transfer wobjects from one figure to another.
+Visvis has a strong object oriented design and employs a parental structure. The root of this structure is the [figure](cls_BaseFigure) object. Children of this object can be all sorts of widget objects (or [Wibjects](cls_Wibject)), which can again contain other widgets. The parental structure can be changed on the fly using the `parent` property, making it easy to build a tree structure of objects, or transfer wobjects from one figure to another.
 
-An important wibject is the [Axes](cls_Axes.md) class: it represents a scene in "world coordinates", that is looked upon with one of the different camera types, and can be interacted with with the mouse.  Note that this concept of figure objects and axes objects is similar to Matplotlib and Matlab.
+An important wibject is the [Axes](cls_Axes) class: it represents a scene in "world coordinates", that is looked upon with one of the different camera types, and can be interacted with with the mouse.  Note that this concept of figure objects and axes objects is similar to Matplotlib and Matlab.
 
-Multiple world-objects (or [Wobjects](cls_Wobject.md)) can easily be inserted in the scene by making them a child of the axes object. These world objects can be anything from plots ([lines](cls_Line.md) with markers), to [images](cls_Texture2D.md), 3D rendered [volumes](cls_Texture3D.md), shaded [meshes](cls_Mesh.md), or you can program your own world object class.
+Multiple world-objects (or [Wobjects](cls_Wobject)) can easily be inserted in the scene by making them a child of the axes object. These world objects can be anything from plots ([lines](cls_Line) with markers), to [images](cls_Texture2D), 3D rendered [volumes](cls_Texture3D), shaded [meshes](cls_Mesh), or you can program your own world object class.
 
-All [Wibjects](cls_Wibject.md) and [Wobjects](cls_Wobject.md) have various properties that can be modified to change their behavior and appearance. Together with an auto-completion tool, this makes it easy to control the visualization of your data. All classes, methods and functions have a descriptive docstring (from which the API reference in this wiki is generated).
+All [Wibjects](cls_Wibject) and [Wobjects](cls_Wobject) have various properties that can be modified to change their behavior and appearance. Together with an auto-completion tool, this makes it easy to control the visualization of your data. All classes, methods and functions have a descriptive docstring (from which the API reference in this wiki is generated).
 
 
 ## Naming conventions ##
@@ -106,7 +106,7 @@ embedded as a widget in an application.
 
 An axes (which is a wibject) resides inside a figure. One figure can
 contain multiple axes. Inside an axes, a scene in world coordinates is rendered. (Each Axes object is contained in an AxesContainer object to enable relative positioning of
-the axes. See the [AxesContainer](cls_AxesContainer.md) class for more information.)
+the axes. See the [AxesContainer](cls_AxesContainer) class for more information.)
 
 An Axis (note the "i") is a wobject responsible for drawing the lines and tickmarks for each dimension.  Additionally, it draws the text of the xlabel, ylabel and zlabel properties of the axes, and for drawing the grid and minorgrid.
 

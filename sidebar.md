@@ -1,30 +1,30 @@
 ### Main ###
 
-  * [Introduction](Visvis_basics.md)
-  * [Installation and requirements](Installation.md)
-  * [Release notes and Roadmap](releaseNotes.md)
-  * [Features](Features.md)
-  * [Examples](Examples.md)
-  * [Screenshots](Screenshots.md)
-  * [FAQ](FAQ.md)
-  * [Mission](Mission.md)
+  * [Introduction](Visvis_basics)
+  * [Installation and requirements](Installation)
+  * [Release notes and Roadmap](releaseNotes)
+  * [Features](Features)
+  * [Examples](Examples)
+  * [Screenshots](Screenshots)
+  * [FAQ](FAQ)
+  * [Mission](Mission)
 
 
 ### Visvis API (v1.8) ###
 
-  * [The classes](classes.md)
-  * [The functions](functions.md)
+  * [The classes](classes)
+  * [The functions](functions)
 
 
 ### Doc Topics ###
-  * [Configuring visvis](Settings.md)
-  * [Events, picking and timers](Events.md)
-  * [The backends](Backends.md)
-  * [Visualizing anisotropic data](Anisotropy.md)
-  * [Creating new Wibjects and Wobjects](creatingWibjectsAndWobjects.md)
-  * [Limitations of older OpenGl versions](opengl_version_limitations.md)
-  * [The points module](points_module.md)
-  * [Colormaps](Colormaps.md)
-  * [Text and formatting](Text.md)
-  * [Publishing figures and movies](Publishing.md)
-  * [Freezing with visvis](Freezing.md)
+  * [Configuring visvis](Settings)
+  * [Events, picking and timers](Events)
+  * [The backends](Backends)
+  * [Visualizing anisotropic data](Anisotropy)
+  * [Creating new Wibjects and Wobjects](creatingWibjectsAndWobjects)
+  * [Limitations of older OpenGl versions](opengl_version_limitations)
+  * [The points module](points_module)
+  * [Colormaps](Colormaps)
+  * [Text and formatting](Text)
+  * [Publishing figures and movies](Publishing)
+  * [Freezing with visvis](Freezing)

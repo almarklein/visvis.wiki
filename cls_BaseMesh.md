@@ -4,7 +4,7 @@
 #### <font color='#FFF'>basemesh</font> ####
 # <font color='#00B'>class BaseMesh(vertices, faces=None, normals=None, values=None, verticesPerFace=3)</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 The BaseMesh class represents a mesh in its pure mathematical form (without any visualization properties). Essentially, it serves as a container for the vertices, normals, faces, and values.
 
@@ -19,7 +19,7 @@ The old signature may also be used, but will be removed in future versions: Base
 **The BaseMesh class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#SetColors.md'>SetColors</a><br /><a href='#SetFaces.md'>SetFaces</a><br /><a href='#SetNormals.md'>SetNormals</a><br /><a href='#SetTexcords.md'>SetTexcords</a><br /><a href='#SetValues.md'>SetValues</a><br /><a href='#SetVertices.md'>SetVertices</a><br /></td>
+<a href='#SetColors'>SetColors</a><br /><a href='#SetFaces'>SetFaces</a><br /><a href='#SetNormals'>SetNormals</a><br /><a href='#SetTexcords'>SetTexcords</a><br /><a href='#SetValues'>SetValues</a><br /><a href='#SetVertices'>SetVertices</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

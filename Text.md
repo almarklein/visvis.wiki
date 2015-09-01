@@ -1,6 +1,6 @@
-Visvis supports rendering of text. It has a [Label](cls_Label.md) class and a [Text](cls_Text.md) class, which are a wibject and a wobject respectively. Both are able to produce a single line of text oriented at a certain angle.
+Visvis supports rendering of text. It has a [Label](cls_Label) class and a [Text](cls_Text) class, which are a wibject and a wobject respectively. Both are able to produce a single line of text oriented at a certain angle.
 
-See the [text example](example_text.md).
+See the [text example](example_text).
 
 ### Character support ###
 

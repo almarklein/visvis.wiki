@@ -4,7 +4,7 @@
 #### <font color='#FFF'>quaternion</font> ####
 # <font color='#00B'>class Quaternion(w=1, x=0, y=0, z=0, normalize=True)</font> #
 
-Inherits from [object](cls_object.md).
+Inherits from [object](cls_object).
 
 A quaternion is a mathematically convenient way to describe rotations.
 
@@ -15,9 +15,9 @@ A quaternion is a mathematically convenient way to describe rotations.
 **The Quaternion class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#conjugate.md'>conjugate</a><br /><a href='#copy.md'>copy</a><br /><a href='#exp.md'>exp</a><br /><a href='#get_axis_angle.md'>get_axis_angle</a><br /><a href='#get_matrix.md'>get_matrix</a><br /></td>
+<a href='#conjugate'>conjugate</a><br /><a href='#copy'>copy</a><br /><a href='#exp'>exp</a><br /><a href='#get_axis_angle'>get_axis_angle</a><br /><a href='#get_matrix'>get_matrix</a><br /></td>
 <td valign='top'>
-<a href='#inverse.md'>inverse</a><br /><a href='#log.md'>log</a><br /><a href='#norm.md'>norm</a><br /><a href='#normalize.md'>normalize</a><br /><a href='#rotate_point.md'>rotate_point</a><br /></td>
+<a href='#inverse'>inverse</a><br /><a href='#log'>log</a><br /><a href='#norm'>norm</a><br /><a href='#normalize'>normalize</a><br /><a href='#rotate_point'>rotate_point</a><br /></td>
 <td valign='top'>
 </td>
 </tr></table>

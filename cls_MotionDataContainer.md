@@ -4,7 +4,7 @@
 #### <font color='#FFF'>motiondatacontainer</font> ####
 # <font color='#00B'>class MotionDataContainer(parent, interval=100)</font> #
 
-Inherits from [Wobject](cls_Wobject.md), [MotionMixin](cls_MotionMixin.md).
+Inherits from [Wobject](cls_Wobject), [MotionMixin](cls_MotionMixin).
 
 The motion data container is a wobject that can contain several data, which are displayed as a sequence.
 
@@ -35,7 +35,7 @@ for im in ims:
 
 **The MotionDataContainer class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#timer.md'>timer</a><br /></td>
+<a href='#timer'>timer</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

@@ -4,7 +4,7 @@
 #### <font color='#FFF'>polarline</font> ####
 # <font color='#00B'>class PolarLine(parent, angle(radians), mag)</font> #
 
-Inherits from [Line](cls_Line.md).
+Inherits from [Line](cls_Line).
 
 The Polarline class represents a set of points (locations) in world coordinates. This class can draw lines between the points,  markers at the point coordinates, or both.
 

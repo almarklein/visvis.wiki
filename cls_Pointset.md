@@ -4,7 +4,7 @@
 #### <font color='#FFF'>pointset</font> ####
 # <font color='#00B'>class Pointset(ndim)</font> #
 
-Inherits from [BasePoints](cls_BasePoints.md).
+Inherits from [BasePoints](cls_BasePoints).
 
 Represents a set of points or vectors (of any dimension).
 
@@ -39,7 +39,7 @@ pp.contains(3,4)    # will return True
 
 **The Pointset class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#data.md'>data</a><br /></td>
+<a href='#data'>data</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -49,9 +49,9 @@ pp.contains(3,4)    # will return True
 **The Pointset class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#append.md'>append</a><br /><a href='#clear.md'>clear</a><br /><a href='#contains.md'>contains</a><br /><a href='#copy.md'>copy</a><br /><a href='#extend.md'>extend</a><br /></td>
+<a href='#append'>append</a><br /><a href='#clear'>clear</a><br /><a href='#contains'>contains</a><br /><a href='#copy'>copy</a><br /><a href='#extend'>extend</a><br /></td>
 <td valign='top'>
-<a href='#insert.md'>insert</a><br /><a href='#pop.md'>pop</a><br /><a href='#remove.md'>remove</a><br /><a href='#remove_all.md'>remove_all</a><br /></td>
+<a href='#insert'>insert</a><br /><a href='#pop'>pop</a><br /><a href='#remove'>remove</a><br /><a href='#remove_all'>remove_all</a><br /></td>
 <td valign='top'>
 </td>
 </tr></table>

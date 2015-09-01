@@ -20,7 +20,7 @@ To register or unregister a callback, use the Bind and Unbind methods When fired
 
 **The BaseEvent class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#eventName.md'>eventName</a><br /><a href='#hasHandlers.md'>hasHandlers</a><br /><a href='#modifiers.md'>modifiers</a><br /><a href='#owner.md'>owner</a><br /><a href='#type.md'>type</a><br /></td>
+<a href='#eventName'>eventName</a><br /><a href='#hasHandlers'>hasHandlers</a><br /><a href='#modifiers'>modifiers</a><br /><a href='#owner'>owner</a><br /><a href='#type'>type</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -30,7 +30,7 @@ To register or unregister a callback, use the Bind and Unbind methods When fired
 **The BaseEvent class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Accept.md'>Accept</a><br /><a href='#Bind.md'>Bind</a><br /><a href='#Fire.md'>Fire</a><br /><a href='#Ignore.md'>Ignore</a><br /><a href='#Set.md'>Set</a><br /><a href='#SetHandled.md'>SetHandled</a><br /><a href='#Unbind.md'>Unbind</a><br /></td>
+<a href='#Accept'>Accept</a><br /><a href='#Bind'>Bind</a><br /><a href='#Fire'>Fire</a><br /><a href='#Ignore'>Ignore</a><br /><a href='#Set'>Set</a><br /><a href='#SetHandled'>SetHandled</a><br /><a href='#Unbind'>Unbind</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

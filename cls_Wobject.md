@@ -4,7 +4,7 @@
 #### <font color='#FFF'>wobject</font> ####
 # <font color='#00B'>class Wobject(parent)</font> #
 
-Inherits from [BaseObject](cls_BaseObject.md).
+Inherits from [BaseObject](cls_BaseObject).
 
 A Wobject (world object) is a visual element that  is drawn in 3D world coordinates (in the scene). Wobjects can be  children of other wobjects or of an Axes object (which is the wibject that represents the scene).
 
@@ -18,7 +18,7 @@ The transformations are represented by Transform_`*` objects in  the list named 
 
 **The Wobject class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#transformations.md'>transformations</a><br /></td>
+<a href='#transformations'>transformations</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -28,7 +28,7 @@ The transformations are represented by Transform_`*` objects in  the list named 
 **The Wobject class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#Draw.md'>Draw</a><br /><a href='#GetAxes.md'>GetAxes</a><br /><a href='#TransformPoint.md'>TransformPoint</a><br /></td>
+<a href='#Draw'>Draw</a><br /><a href='#GetAxes'>GetAxes</a><br /><a href='#TransformPoint'>TransformPoint</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

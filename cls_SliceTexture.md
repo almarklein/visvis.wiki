@@ -4,7 +4,7 @@
 #### <font color='#FFF'>slicetexture</font> ####
 # <font color='#00B'>class SliceTexture</font> #
 
-Inherits from [BaseTexture](cls_BaseTexture.md).
+Inherits from [BaseTexture](cls_BaseTexture).
 
 
 A slice texture is a 2D texture of a 3D data volume. It enables  visualizing 3D data without the need for glsl renderering (and can therefore be used on older systems.
@@ -15,7 +15,7 @@ A slice texture is a 2D texture of a 3D data volume. It enables  visualizing 3D 
 
 **The SliceTexture class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#axis.md'>axis</a><br /><a href='#edgeColor.md'>edgeColor</a><br /><a href='#edgeColor2.md'>edgeColor2</a><br /><a href='#index.md'>index</a><br /></td>
+<a href='#axis'>axis</a><br /><a href='#edgeColor'>edgeColor</a><br /><a href='#edgeColor2'>edgeColor2</a><br /><a href='#index'>index</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>

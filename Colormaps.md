@@ -7,6 +7,6 @@ CM\_AUTUMN, CM\_BONE, CM\_COOL, CM\_COPPER, CM\_GRAY, CM\_HOT, CM\_HSV, CM\_JET,
 
 A dictionary of these default colormaps is available as vv.cm.colormaps.
 
-There is also a [ColormapEditor](cls_ColormapEditor.md) widget that can be used to manually change the colormap in use.
+There is also a [ColormapEditor](cls_ColormapEditor) widget that can be used to manually change the colormap in use.
 
-See also the [colormaps example](example_colormaps.md).
+See also the [colormaps example](example_colormaps).
