@@ -4,7 +4,7 @@
 #### <font color='#FFF'>aarray</font> ####
 # <font color='#00B'>class Aarray(shape_or_array, sampling=None, origin=None, fill=None, dtype='float32', <code>*</code><code>*</code>kwargs)</font> #
 
-Inherits from [ndarray](cls_ndarray.md).
+Inherits from [ndarray](cls_ndarray).
 
 Anisotropic array; inherits from numpy.ndarray and adds a sampling  and origin property which gives the sample distance and offset for each dimension.
 
@@ -36,7 +36,7 @@ World coordinates are expressed as Point instances (except for the  "origin" pro
 
 **The Aarray class implements the following properties:**<br /><table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#origin.md'>origin</a><br /><a href='#sampling.md'>sampling</a><br /></td>
+<a href='#origin'>origin</a><br /><a href='#sampling'>sampling</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
@@ -46,7 +46,7 @@ World coordinates are expressed as Point instances (except for the  "origin" pro
 **The Aarray class implements the following methods:**<br />
 <table cellpadding='10px'><tr>
 <td valign='top'>
-<a href='#get_end.md'>get_end</a><br /><a href='#get_size.md'>get_size</a><br /><a href='#get_start.md'>get_start</a><br /><a href='#index_to_point.md'>index_to_point</a><br /><a href='#point_to_index.md'>point_to_index</a><br /><a href='#sample.md'>sample</a><br /></td>
+<a href='#get_end>get_end</a><br /><a href='#get_size'>get_size</a><br /><a href='#get_start'>get_start</a><br /><a href='#index_to_point'>index_to_point</a><br /><a href='#point_to_index'>point_to_index</a><br /><a href='#sample'>sample</a><br /></td>
 <td valign='top'>
 </td>
 <td valign='top'>
