@@ -701,22 +701,20 @@ directory that defines a function with the same name as the module.
 > Note: the backend can be changed even when figures are created with another backend, but this is not recommended.
 
 > <b><u><font color='#A50'>Example embedding in Qt4</font></u></b><br />
-```
-  # Near the end of the script:
-  
-  # Get app instance and create native app
-  app = vv.use('pyside')
-  app.Create() 
-  
-  # Create window
-  m = MainWindow()
-  m.resize(560, 420)
-  m.show()
-  
-  # Run main loop
-  app.Run()
-  
-```
+
+>     # Near the end of the script:
+>     
+>     # Get app instance and create native app
+>     app = vv.use('pyside')
+>     app.Create() 
+>     
+>     # Create window
+>     m = MainWindow()
+>     m.resize(560, 420)
+>     m.show()
+>     
+>     # Run main loop
+>     app.Run()
 
 #### <font color='#FFF'>view</font> ####
 ### <font color='#066'>view(viewparams=None, axes=None, <code>*</code><code>*</code>kw)</font> ###
@@ -794,4 +792,3 @@ directory that defines a function with the same name as the module.
 
 
 ---
-
