@@ -4,10 +4,21 @@
 
 ## Future work ##
 
-I am now focusing my energy on [Vispy](http://vispy.org), and leave work
-on Visvis limited to maintenance such as fixing bugs and implementing small
-features. Vispy will eventually replace Visvis, but at this time it is still
-in development and can not yet replace Visvis.
+Visvis is a relatively complete library, but my work on it is 
+limited to maintenance such as fixing bugs and implementing small
+features. 
+
+## Release 1.9.4 (02-02-2017)
+
+* Show warnings when using vvmovie; imageio should be used instead
+* Fix for newer numpy version which does not accept non-integer indices
+* Added Viridis and magma colormaps, as well as an extra CT colormap
+* Fixes to the manifest
+
+## Release 1.9.3 (22-03-2016)
+
+* Fix in histogram for new Numpy version
+* Fix #87
 
 ## Release 1.9.2 (01-09-2015)
 
