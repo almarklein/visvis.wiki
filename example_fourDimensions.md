@@ -1,6 +1,6 @@
 
 
-![http://wiki.visvis.googlecode.com/hg/images/examples/example_fourDimensions.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_fourDimensions.gif)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_fourDimensions.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_fourDimensions.gif)
 
 ```python
 #!/usr/bin/env python

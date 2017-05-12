@@ -1,6 +1,6 @@
 
 
-![http://wiki.visvis.googlecode.com/hg/images/examples/example_anisotropicData2.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_anisotropicData2.png)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_anisotropicData2.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_anisotropicData2.png)
 
 ```python
 #!/usr/bin/env python

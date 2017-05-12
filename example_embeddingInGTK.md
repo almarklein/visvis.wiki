@@ -1,6 +1,6 @@
 
 
-![http://wiki.visvis.googlecode.com/hg/images/examples/example_embeddingInGTK.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_embeddingInGTK.png)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_embeddingInGTK.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_embeddingInGTK.png)
 
 ```python
 #!/usr/bin/env python
