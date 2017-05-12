@@ -26,7 +26,7 @@ vv.screenshot('figure1.jpg', sf=3, bg='w') # sf: scale factor
 Here's an example cut out from a screenshot obtained in this way (relativeFontSize=1.3,
 sf=3).
 
-![http://wiki.visvis.googlecode.com/hg/images/example_highRes.png](http://wiki.visvis.googlecode.com/hg/images/example_highRes.png)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/example_highRes.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/example_highRes.png)
 
 
 

@@ -24,7 +24,7 @@ Online **documentation** is available for all [classes](classes) and [functions]
 At EuroScipy 2012, I gave a talk about Visvis. The long version of the presentation can be seen [here](https://docs.google.com/presentation/pub?id=17J5IVIoh2zQk49ycYh__CYpi33aWi0oSljI_MnYByeg&start=false&loop=false&delayms=3000) and there is also a [PDF](https://dl.dropbox.com/u/1463853/docs/Talk%20on%20Visvis%20at%20Euroscipy%202012.pdf).
 
 ## Example ##
-[![](http://wiki.visvis.googlecode.com/hg/images/overviewScreen.png)](http://code.google.com/p/visvis/wiki/example_overview)
+[![](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/overviewScreen.png)](https://github.com/almarklein/visvis/wiki/example_overview)
 
 Click on the figure to see the **code** and how the user can interact with the figure.
 

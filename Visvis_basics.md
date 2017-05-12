@@ -8,7 +8,7 @@ Visvis is a pure Python library for visualization of 1D to 4D data in an object 
 
 Visvis shares quite a bit of functionality with both [Matplotlib](http://matplotlib.sourceforge.net/) and [Mayavi](http://code.enthought.com/projects/mayavi/). The combination of a clear object oriented visualization approach, and the simple (yet effective) event system, make that Visvis is good at making interactive applications.
 
-![http://wiki.visvis.googlecode.com/hg/images/visvis_mpl_mayavi.png](http://wiki.visvis.googlecode.com/hg/images/visvis_mpl_mayavi.png)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/visvis_mpl_mayavi.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/visvis_mpl_mayavi.png)
 
 ### Object oriented design ###
 

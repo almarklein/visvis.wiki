@@ -1,6 +1,6 @@
 
 
-![http://wiki.visvis.googlecode.com/hg/images/examples/example_polarplots.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_polarplots.png)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_polarplots.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_polarplots.png)
 
 ```python
 #!/usr/bin/env python

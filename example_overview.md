@@ -1,6 +1,6 @@
 
 
-![http://wiki.visvis.googlecode.com/hg/images/examples/example_overview.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_overview.gif)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_overview.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_overview.gif)
 
 ```python
 #!/usr/bin/env python
@@ -70,4 +70,4 @@ Note that the text objects for the axis and legend are also children of
 the respective objects, but have been left out of the image for clarity. World
 objects are shown in blue.
 
-![http://wiki.visvis.googlecode.com/hg/images/graph_structure.png](http://wiki.visvis.googlecode.com/hg/images/graph_structure.png)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.png)

@@ -1,6 +1,6 @@
 
 
-![http://wiki.visvis.googlecode.com/hg/images/examples/example_transparentTextures.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_transparentTextures.png)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_transparentTextures.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_transparentTextures.png)
 
 ```python
 #!/usr/bin/env python

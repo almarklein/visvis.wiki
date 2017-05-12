@@ -1,6 +1,6 @@
 
 
-![http://wiki.visvis.googlecode.com/hg/images/examples/example_text.png](http://wiki.visvis.googlecode.com/hg/images/examples/example_text.png)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_text.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_text.png)
 
 ```python
 #!/usr/bin/env python

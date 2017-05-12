@@ -1,6 +1,6 @@
 
 
-![http://wiki.visvis.googlecode.com/hg/images/examples/example_pointCloud.gif](http://wiki.visvis.googlecode.com/hg/images/examples/example_pointCloud.gif)
+![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_pointCloud.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_pointCloud.gif)
 
 ```python
 #!/usr/bin/env python
