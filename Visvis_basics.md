@@ -54,7 +54,7 @@ this probably means that some calculations are required to produce the result, o
 ## Interactive shell vs. script ##
 
 Visvis is designed to be used interactively in a shell. This does mean the shell needs to implement the backends GUI toolkit's main loop, or otherwise keep the used backend up-to-date.
-  * In [IEP](http://code.google.com/p/iep), use `shell > Edit shell configurations` to set the gui toolkit.
+  * In [Pyzo](http://pyzo.org), use `shell > Edit shell configurations` to set the gui toolkit.
   * In IPython use the -wthread or -q4thread for the wx and qt4 backends respectively.  Note that the fltk backend cannot be used interactively in IPython because IPython does not support that GUI toolkit.
 
 

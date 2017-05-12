@@ -13,8 +13,6 @@ Visvis ...
   * runs on Python 2.x and Python 3.x
   * requires [Numpy](http://numpy.scipy.org/), [pyOpenGl](http://pyopengl.sourceforge.net/) and a [GUI backend](Installation#Supported_backend_GUI_toolkits).
 
-Notice: Vispy will eventually replace Visvis, see [roadmap](http://code.google.com/p/visvis/wiki/releaseNotes).
-
 ## How visvis works ##
 
 With visvis a range of different data can be visualized by simply adding [world objects](cls_Wobject) to a scene (i.e. an [axes](cls_Axes)). These world objects can be anything from plots ([lines](example_plotting) with markers), to [images](example_images), 3D rendered [volumes](example_volumes), shaded [meshes](example_meshes), or you can program your own world object class. If required, these data can also be [moved](example_fourDimensions) in time.

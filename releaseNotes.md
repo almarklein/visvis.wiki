@@ -27,13 +27,13 @@ features.
 
 ## Release 1.9 (26-12-2012) ##
 
-  * [issue 65](https://code.google.com/p/visvis/issues/detail?id=65): Line.Set\*data does not accept a list, neither a np.array of integers
+  * [issue 65](https://github.com/almarklein/visvis/issues/65): Line.Set\*data does not accept a list, neither a np.array of integers
   * Can now render text in xkcd font
   * Simplified lighting in volume rendering, thereby making it work on more systems
 
   * Added medical image volume: vv.volread('stent')
-  * Fixes related to freezing: [issue 67](https://code.google.com/p/visvis/issues/detail?id=67), [issue 68](https://code.google.com/p/visvis/issues/detail?id=68)
-  * Textures support more numpy types: [issue 69](https://code.google.com/p/visvis/issues/detail?id=69), [issue 70](https://code.google.com/p/visvis/issues/detail?id=70)
+  * Fixes related to freezing: [issue 67](https://github.com/almarklein/visvis/issues/67), [issue 68](https://github.com/almarklein/visvis/issues/68)
+  * Textures support more numpy types: [issue 69](https://github.com/almarklein/visvis/issues/69), [issue 70](https://github.com/almarklein/visvis/issues/70)
   * Can use imageio library for reading/saving images
   * Better handling of invalid values in Line class (plotting)
   * Fixed error in surf()
@@ -44,25 +44,25 @@ features.
 
 ## Release 1.8 (17-12-2012) ##
 
-  * [issue 52](https://code.google.com/p/visvis/issues/detail?id=52): Better separation of widget and figure creation, making it easier to embed visvis in threaded applications.
-  * [issue 61](https://code.google.com/p/visvis/issues/detail?id=61): Better handling of NaN, Inf in line objects, barplots, boxplots, and calculation of axes limits.
-  * [issue 63](https://code.google.com/p/visvis/issues/detail?id=63): Fixed potential memory leak in case many textures/meshes are created and destroyed.
-  * Fixes issues related to fig.enableUserInteraction = False ([issue 57](https://code.google.com/p/visvis/issues/detail?id=57))
-  * [issue 60](https://code.google.com/p/visvis/issues/detail?id=60): Improved the (api of) the surf function
+  * [issue 52](https://github.com/almarklein/visvis/issues/52): Better separation of widget and figure creation, making it easier to embed visvis in threaded applications.
+  * [issue 61](https://github.com/almarklein/visvis/issues/61): Better handling of NaN, Inf in line objects, barplots, boxplots, and calculation of axes limits.
+  * [issue 63](https://github.com/almarklein/visvis/issues/63): Fixed potential memory leak in case many textures/meshes are created and destroyed.
+  * Fixes issues related to fig.enableUserInteraction = False ([issue 57](https://github.com/almarklein/visvis/issues/57))
+  * [issue 60](https://github.com/almarklein/visvis/issues/60): Improved the (api of) the surf function
   * The bar plot now supports the `bottom` keyword, allowing for stacked bar charts.
   * Fixed that imwrite() did not accept RGBA
   * Meshes can now be made (semi)transparent by giving RGBA values to mesh.faceColor.
   * Better alignment of rotated x-ticks.
   * Integration with Pyzo. In particular, visvis now looks in Pyzo's shared directory when looking for the freetype lib.
-  * Visvis now stores its config file locally if running in a portable distribution (see https://code.google.com/p/iep/issues/detail?id=99)
+  * Visvis now stores its config file locally if running in a portable distribution (see https://github.com/pyzo/pyzo/issues/99)
 
 
 ## Release 1.7 (22-08-2012) ##
 
-  * Support for Python 3 (see comment below) ([issue 35](https://code.google.com/p/visvis/issues/detail?id=35))
-  * PySide backend ([issue 31](https://code.google.com/p/visvis/issues/detail?id=31))
-  * Full Unicode support (see comment below) ([issue 25](https://code.google.com/p/visvis/issues/detail?id=25))
-  * Much more beautiful text, particularly at large font sizes ([issue 25](https://code.google.com/p/visvis/issues/detail?id=25))
+  * Support for Python 3 (see comment below) ([issue 35](https://github.com/almarklein/visvis/issues/35))
+  * PySide backend ([issue 31](https://github.com/almarklein/visvis/issues/31))
+  * Full Unicode support (see comment below) ([issue 25](https://github.com/almarklein/visvis/issues/25))
+  * Much more beautiful text, particularly at large font sizes ([issue 25](https://github.com/almarklein/visvis/issues/25))
   * Introduction of eventScroll, which is used to zoom an axes (isue 34)
   * Improvements to the event system (see comment below)
   * Wobject class has new `TransformPoint` method.
@@ -71,13 +71,13 @@ features.
   * Added a 'utils' subackage for code related to, but not part of visvis.
   * The utils subpackage contains a Cython based Marching Cubes algorithm
   * 2D camera also applies lighting.
-  * Visvis is now installable using pip ([issue 37](https://code.google.com/p/visvis/issues/detail?id=37))
-  * Reading and writing images via imageio ([issue 38](https://code.google.com/p/visvis/issues/detail?id=38))
+  * Visvis is now installable using pip ([issue 37](https://github.com/almarklein/visvis/issues/37))
+  * Reading and writing images via imageio ([issue 38](https://github.com/almarklein/visvis/issues/38))
   * All functions have an example at the bottom of the script.
   * Added gif image that can be used as an example ('newtonscradle.gif')
   * io package is renamed to vvio (because a name conflict broke the pip installation), and is now lazy-loaded (only when needed).
   * Fixed an issue with sprites not working (revision e868aeb399d2)
-  * [issue 39](https://code.google.com/p/visvis/issues/detail?id=39), [issue 50](https://code.google.com/p/visvis/issues/detail?id=50), [issue 43](https://code.google.com/p/visvis/issues/detail?id=43), [issue 48](https://code.google.com/p/visvis/issues/detail?id=48)
+  * [issue 39](https://github.com/almarklein/visvis/issues/39), [issue 50](https://github.com/almarklein/visvis/issues/50), [issue 43](https://github.com/almarklein/visvis/issues/43), [issue 48](https://github.com/almarklein/visvis/issues/48)
 
 
 **Notes on Python 3:**
@@ -166,7 +166,7 @@ Here's a list of the most notable changes in this release:
 
 Changes to camera system:
   * The cameras are now more explicitly exposed to the user, and are listed on the wiki API page.
-  * Reimplemented the [FlyCamera](cls_FlyCamera) so it is much easier to control. Some gaming experience will still help though :) see the [meshes example](http://code.google.com/p/visvis/wiki/example_meshes) for a movie.
+  * Reimplemented the [FlyCamera](cls_FlyCamera) so it is much easier to control. Some gaming experience will still help though :) see the [meshes example](https://github.com/almarklein/visvis/wiki/example_meshes) for a movie.
   * Changed camera behavior of axes.daspectAuto. Previously it meant that axes.daspect was ignored. Now it means that axes.daspect is automatically modified by the camera to nicely fit the data on screen.
   * By default, cameras can now be selected using the keyboard by holding ALT and pressing any of the number keys (1,2,3 for Fly, 2D and 3D camera respectively).
   * Made it easier for the user to set a new camera, for example to use a single camera for multiple axes. See the new axes.camera property. This also makes it easier to create a whole new camera class and use that.
@@ -178,8 +178,8 @@ Some of the many fixed issues:
   * Mouse-driven translation now occurs in plane perpendicular to the camera.
   * Fixed bug in calculating normals for mesh objects.
   * Fixed bug that prevented the user from given RGBA colors to mesh objects.
-  * Fixed [issue 19](https://code.google.com/p/visvis/issues/detail?id=19) (Key events no longer work on wx).
-  * Fixed [issue 20](https://code.google.com/p/visvis/issues/detail?id=20).
+  * Fixed [issue 19](https://github.com/almarklein/visvis/issues/19) (Key events no longer work on wx).
+  * Fixed [issue 20](https://github.com/almarklein/visvis/issues/20).
   * Fixed wx backend (in newer versions there is no Parent property).
   * Fixed downsampling of texture data (made it also more lightweight).
 
@@ -224,8 +224,8 @@ Furthermore, many docstrings have been improved and so has the script that creat
 ## Release 1.3.1 (06-07-2010) ##
 Bug fix release.
 
-  * Fixes [issue 10](https://code.google.com/p/visvis/issues/detail?id=10)
-  * Fixes [issue 11](https://code.google.com/p/visvis/issues/detail?id=11)
+  * Fixes [issue 10](https://github.com/almarklein/visvis/issues/10)
+  * Fixes [issue 11](https://github.com/almarklein/visvis/issues/11)
 
 
 ## Release 1.3 (29-06-2010) ##
@@ -269,7 +269,7 @@ to merge code from other contributers.
 Some significant changes in code for the backends to make visvis work on Linux. Also some api changes with regard to the events. I planned to implement lighting for version 1.2, but I wanted to solve the Linux problems first and release asap.
 
 ### Bug fixes ###
-  * Changed time.clock() usage to time.time(), solving [issue 2](https://code.google.com/p/visvis/issues/detail?id=2).
+  * Changed time.clock() usage to time.time(), solving [issue 2](https://github.com/almarklein/visvis/issues/2).
   * Did a redesign on how visvis interacts with the backend GUI toolkit. This made visvis work on Linux a lot better.
   * As a consequence of the above changes, the fltk backend is now stable as well.
   * Visvis now also works in IPython (with wx and qt4 backend).
