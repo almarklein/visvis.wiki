@@ -1,5 +1,12 @@
 # Welcome to the Visvis docs!
 
+
+### Visvis API ###
+
+  * [The classes](classes)
+  * [The functions](functions)
+
+
 ### Visvis guide ###
 
   * [Introduction](Visvis_basics)
@@ -12,13 +19,7 @@
   * [Mission](Mission)
 
 
-### Visvis API ###
-
-  * [The classes](classes)
-  * [The functions](functions)
-
-
-### Doc Topics ###
+### Topics ###
   * [Configuring visvis](Settings)
   * [Events, picking and timers](Events)
   * [The backends](Backends)
