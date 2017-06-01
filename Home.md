@@ -1,5 +1,12 @@
 # Welcome to the Visvis docs!
 
+
+### Visvis API ###
+
+  * [The classes](classes)
+  * [The functions](functions)
+
+
 ### Visvis guide ###
 
   * [Introduction](Visvis_basics)
@@ -10,12 +17,6 @@
   * [Screenshots](Screenshots)
   * [FAQ](FAQ)
   * [Mission](Mission)
-
-
-### Visvis API ###
-
-  * [The classes](classes)
-  * [The functions](functions)
 
 
 ### Doc Topics ###
