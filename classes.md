@@ -10,83 +10,83 @@ to visualize, and wibjects help doing that. Both the Wibject and Wobject
 class inherit from visvis.BaseObject.
 <table width="100%"><tr>
 <td valign="top">
-**Base classes:**
-  * [BaseObject](#cls_BaseObject]
-  * [Wibject](#cls_Wibject]
-  * [Wobject](#cls_Wobject]
+<b>Base classes:</b><br />
+<a href="cls_BaseObject">BaseObject</a><br />
+<a href="cls_Wibject">Wibject</a><br />
+<a href="cls_Wobject">Wobject</a><br />
 </td>
 <td valign="top">
-**Wibject classes:**
-  * [Axes](#cls_Axes]
-  * [AxesContainer](#cls_AxesContainer]
-  * [BaseFigure](#cls_BaseFigure]
-  * [BaseMapableEditor](#cls_BaseMapableEditor]
-  * [BaseSlider](#cls_BaseSlider]
-  * [Box](#cls_Box]
-  * [ClimEditor](#cls_ClimEditor]
-  * [Colorbar](#cls_Colorbar]
-  * [ColormapEditor](#cls_ColormapEditor]
-  * [DraggableBox](#cls_DraggableBox]
-  * [Label](#cls_Label]
-  * [Legend](#cls_Legend]
-  * [PushButton](#cls_PushButton]
-  * [RadioButton](#cls_RadioButton]
-  * [RangeSlider](#cls_RangeSlider]
-  * [Slider](#cls_Slider]
-  * [Title](#cls_Title]
-  * [ToggleButton](#cls_ToggleButton]
+<b>Wibject classes:</b><br />
+<a href="cls_Axes">Axes</a><br />
+<a href="cls_AxesContainer">AxesContainer</a><br />
+<a href="cls_BaseFigure">BaseFigure</a><br />
+<a href="cls_BaseMapableEditor">BaseMapableEditor</a><br />
+<a href="cls_BaseSlider">BaseSlider</a><br />
+<a href="cls_Box">Box</a><br />
+<a href="cls_ClimEditor">ClimEditor</a><br />
+<a href="cls_Colorbar">Colorbar</a><br />
+<a href="cls_ColormapEditor">ColormapEditor</a><br />
+<a href="cls_DraggableBox">DraggableBox</a><br />
+<a href="cls_Label">Label</a><br />
+<a href="cls_Legend">Legend</a><br />
+<a href="cls_PushButton">PushButton</a><br />
+<a href="cls_RadioButton">RadioButton</a><br />
+<a href="cls_RangeSlider">RangeSlider</a><br />
+<a href="cls_Slider">Slider</a><br />
+<a href="cls_Title">Title</a><br />
+<a href="cls_ToggleButton">ToggleButton</a><br />
 </td>
 <td valign="top">
-**Wobject classes:**
-  * [BaseAxis](#cls_BaseAxis]
-  * [BaseTexture](#cls_BaseTexture]
-  * [Line](#cls_Line]
-  * [Mesh](#cls_Mesh]
-  * [MotionDataContainer](#cls_MotionDataContainer]
-  * [MotionTexture2D](#cls_MotionTexture2D]
-  * [MotionTexture3D](#cls_MotionTexture3D]
-  * [OrientableMesh](#cls_OrientableMesh]
-  * [PolarLine](#cls_PolarLine]
-  * [SliceTexture](#cls_SliceTexture]
-  * [SliceTextureProxy](#cls_SliceTextureProxy]
-  * [Text](#cls_Text]
-  * [Texture2D](#cls_Texture2D]
-  * [Texture3D](#cls_Texture3D]
+<b>Wobject classes:</b><br />
+<a href="cls_BaseAxis">BaseAxis</a><br />
+<a href="cls_BaseTexture">BaseTexture</a><br />
+<a href="cls_Line">Line</a><br />
+<a href="cls_Mesh">Mesh</a><br />
+<a href="cls_MotionDataContainer">MotionDataContainer</a><br />
+<a href="cls_MotionTexture2D">MotionTexture2D</a><br />
+<a href="cls_MotionTexture3D">MotionTexture3D</a><br />
+<a href="cls_OrientableMesh">OrientableMesh</a><br />
+<a href="cls_PolarLine">PolarLine</a><br />
+<a href="cls_SliceTexture">SliceTexture</a><br />
+<a href="cls_SliceTextureProxy">SliceTextureProxy</a><br />
+<a href="cls_Text">Text</a><br />
+<a href="cls_Texture2D">Texture2D</a><br />
+<a href="cls_Texture3D">Texture3D</a><br />
 </td>
 <td valign="top">
-**Other classes:**
-  * [Aarray](#cls_Aarray]
-  * [BaseCamera](#cls_BaseCamera]
-  * [BaseEvent](#cls_BaseEvent]
-  * [BaseMesh](#cls_BaseMesh]
-  * [BasePoints](#cls_BasePoints]
-  * [BaseText](#cls_BaseText]
-  * [EventDoubleClick](#cls_EventDoubleClick]
-  * [EventEnter](#cls_EventEnter]
-  * [EventKeyDown](#cls_EventKeyDown]
-  * [EventKeyUp](#cls_EventKeyUp]
-  * [EventLeave](#cls_EventLeave]
-  * [EventMotion](#cls_EventMotion]
-  * [EventMouseDown](#cls_EventMouseDown]
-  * [EventMouseUp](#cls_EventMouseUp]
-  * [EventPosition](#cls_EventPosition]
-  * [EventScroll](#cls_EventScroll]
-  * [FlyCamera](#cls_FlyCamera]
-  * [KeyEvent](#cls_KeyEvent]
-  * [Light](#cls_Light]
-  * [MotionMixin](#cls_MotionMixin]
-  * [MouseEvent](#cls_MouseEvent]
-  * [OrientationForWobjects_mixClass](#cls_OrientationForWobjects_mixClass]
-  * [Point](#cls_Point]
-  * [Pointset](#cls_Pointset]
-  * [Position](#cls_Position]
-  * [Quaternion](#cls_Quaternion]
-  * [Range](#cls_Range]
-  * [ThreeDCamera](#cls_ThreeDCamera]
-  * [Timer](#cls_Timer]
-  * [Transform_Rotate](#cls_Transform_Rotate]
-  * [Transform_Scale](#cls_Transform_Scale]
-  * [Transform_Translate](#cls_Transform_Translate]
-  * [TwoDCamera](#cls_TwoDCamera]
+<b>Other classes:</b><br />
+<a href="cls_Aarray">Aarray</a><br />
+<a href="cls_BaseCamera">BaseCamera</a><br />
+<a href="cls_BaseEvent">BaseEvent</a><br />
+<a href="cls_BaseMesh">BaseMesh</a><br />
+<a href="cls_BasePoints">BasePoints</a><br />
+<a href="cls_BaseText">BaseText</a><br />
+<a href="cls_EventDoubleClick">EventDoubleClick</a><br />
+<a href="cls_EventEnter">EventEnter</a><br />
+<a href="cls_EventKeyDown">EventKeyDown</a><br />
+<a href="cls_EventKeyUp">EventKeyUp</a><br />
+<a href="cls_EventLeave">EventLeave</a><br />
+<a href="cls_EventMotion">EventMotion</a><br />
+<a href="cls_EventMouseDown">EventMouseDown</a><br />
+<a href="cls_EventMouseUp">EventMouseUp</a><br />
+<a href="cls_EventPosition">EventPosition</a><br />
+<a href="cls_EventScroll">EventScroll</a><br />
+<a href="cls_FlyCamera">FlyCamera</a><br />
+<a href="cls_KeyEvent">KeyEvent</a><br />
+<a href="cls_Light">Light</a><br />
+<a href="cls_MotionMixin">MotionMixin</a><br />
+<a href="cls_MouseEvent">MouseEvent</a><br />
+<a href="cls_OrientationForWobjects_mixClass">OrientationForWobjects_mixClass</a><br />
+<a href="cls_Point">Point</a><br />
+<a href="cls_Pointset">Pointset</a><br />
+<a href="cls_Position">Position</a><br />
+<a href="cls_Quaternion">Quaternion</a><br />
+<a href="cls_Range">Range</a><br />
+<a href="cls_ThreeDCamera">ThreeDCamera</a><br />
+<a href="cls_Timer">Timer</a><br />
+<a href="cls_Transform_Rotate">Transform_Rotate</a><br />
+<a href="cls_Transform_Scale">Transform_Scale</a><br />
+<a href="cls_Transform_Translate">Transform_Translate</a><br />
+<a href="cls_TwoDCamera">TwoDCamera</a><br />
 </td>
 </tr></table>

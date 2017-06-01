@@ -1,7 +1,5 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
-https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_statistics.png
-
 ```py
 #!/usr/bin/env python
 """ This example a coupe of ways to visualize statistic data.

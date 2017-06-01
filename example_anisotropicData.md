@@ -1,7 +1,5 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
-https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_anisotropicData.png
-
 ```py
 #!/usr/bin/env python
 import visvis as vv

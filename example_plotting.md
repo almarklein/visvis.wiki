@@ -1,7 +1,5 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
-https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_plotting.png
-
 ```py
 #!/usr/bin/env python
 

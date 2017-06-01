@@ -93,10 +93,10 @@ if True:
                     'Wobject classes', 'Other classes']
     for i in range(4):
         totaldocs += '<td valign="top">\n'
-        totaldocs += '**%s:**\n' % classTypes[i]
+        totaldocs += '<b>%s:</b><br />\n' % classTypes[i]
         for cls in classLists[i]:
             tmp = wikimaker.get_class_name(cls)
-            totaldocs += '  * [%s](#cls_%s]\n' % (tmp, tmp)
+            totaldocs += '<a href="cls_%s">%s</a><br />\n' % (tmp, tmp)
         totaldocs += '</td>\n'
 
     totaldocs += '</tr></table>\n'
@@ -120,9 +120,9 @@ if True:
     funcNames = sorted( vv.functions._functionNames )
     linkList = []
     for key in funcNames: 
-        linkList.append( '<a href="#%s">%s</a>' % (key, key) )
-    totaldocs += "*Here's a list of all the functions currently available:*<br/>\n"
-    totaldocs += wikimaker.create_table_from_list(linkList) + '\n'
+        linkList.append( '<a href="#%s">%s</a><br />' % (key, key) )
+    totaldocs += "**Here's a list of all the functions currently available:**<br/>\n"
+    totaldocs += wikimaker.create_table_from_list(linkList, 4) + '\n'
     
     totaldocs += '----\n\n'
     
@@ -165,7 +165,8 @@ objects are shown in blue.
 
 https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.png
     """
-
+    
+    base_example_image_url = 'https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/'
 
     # Select examples dir
     tmp = vv.misc.getResourceDir()
@@ -186,9 +187,9 @@ https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.
         text = '<!-- Wiki page auto-generated from visvis examples -->\n\n'
         # Include images
         for ext in ['png', 'gif']:
-            im_name = 'images/examples/example_%s.%s' % (name, ext)
+            im_name = 'example_%s.%s' % (name, ext)
             if os.path.isfile(im_name):
-                text += 'https://raw.githubusercontent.com/wiki/almarklein/visvis/' + im_name
+                text += '![%s](%s)' % (im_name, base_example_image_url + im_name)
                 text += '\n\n'
         # Include code
         code = open(fname, 'rb').read().decode('utf-8')
@@ -207,7 +208,7 @@ https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.
     
     # Collect examples per group
     for group in groups:
-        text += '**%s**\n' % group            
+        text += '\n\n**%s**\n\n' % group            
         # Select examples
         for name in groups[group]:
             if name in example_names:

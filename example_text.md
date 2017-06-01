@@ -1,7 +1,5 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
-https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_text.png
-
 ```py
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-

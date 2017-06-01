@@ -1,7 +1,5 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
-https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_lightsAndShading.png
-
 ```py
 #!/usr/bin/env python
 """ This example illustrate different ways to shade mesh objects and

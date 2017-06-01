@@ -1,7 +1,5 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
-https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_bouncingBall.gif
-
 ```py
 #!/usr/bin/env python
 """ This example shows a ball that bounces on a surface and has
