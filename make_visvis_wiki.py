@@ -2,33 +2,32 @@ import os, sys
 import visvis as vv
 import wikimaker
 
-functionsDocstring = """Visvis is object oriented by nature. However, 
-to facilitate creating the visualizing objects and performing other common
-tasks, a set of functions is available.
+functionsDocstring = """
+Visvis is object oriented by nature, but provides a convenient interface
+in the form of the following functions, inspired by the plotting
+interface of Matlab and Matplotlib.
 
-Certain functions that you might be used to from Matlab 
-or Matplotlib are not listed here; they are availabe as properties of the 
-wibjects and wobjects (mostly the Axes and Axis objects). 
+Certain functions that you might be used to from Matlab or Matplotlib
+are not listed here; they are availabe as properties of the wibjects
+and wobjects (mostly the ``Axes`` and ``Axis`` objects). As a rule of
+thumb, a function is available if it creates something (as with
+``xlabel``, ``title``, or ``colorbar``) and not if it changes a property
+(such as ``showGrid`` or ``xTicks``). Further, there are also functions
+that do something that cannot be done in an object oriented way (such
+as ``getframe()`` or ``imwrite()``).
 
-As a rule of thumb, a function
-is available if it creates something (as with xlabel, title, or colorbar) 
-and not if it changes a property (such as showGrid or xTicks). Of course,
-there are also functions that do something that cannot be done in an 
-object oriented way (such as getframe or imwrite).
+"""
 
-The functions are defined in the visvis/functions directory. 
-Anyone can make their own functions by creating a module in that 
-directory that defines a function with the same name as the module.
-\n"""
-
-classDocstring = """Visvis knows two kinds of visualization objects: 
+classDocstring = """
+Visvis knows two kinds of visualization objects: 
 wibjects (widget objects) which have a position in screen coordinates, 
 and wobjects (world objects) which reside in a scene represented by an 
-Axes object. 
+``Axes`` object. 
 
-Most of the time, the wobjects represent the stuff we want 
-to visualize, and wibjects help doing that. Both the Wibject and Wobject 
-class inherit from visvis.BaseObject.
+Most of the time, the wobjects represent the stuff we want to visualize,
+and wibjects help doing that. Both the ``Wibject`` and ``Wobject`` class
+inherit from ``visvis.BaseObject``.
+
 """
 
 
@@ -85,6 +84,7 @@ if True:
     
     # Create a wiki file that gives an overview of all classes
     totaldocs = "# The classes of Visvis \n\n"
+    totaldocs += '*(Visvis version %s)*\n\n' % vv.__version__
     totaldocs += classDocstring
 
     totaldocs += '<table width="100%"><tr>\n'
@@ -97,7 +97,7 @@ if True:
         for cls in classLists[i]:
             tmp = wikimaker.get_class_name(cls)
             name = tmp if len(tmp) <= 20 else tmp[:17] + '...'
-            totaldocs += '<a href="cls_%s">%s</a><br />\n' % (tmp, tmp)
+            totaldocs += '<a href="cls_%s">%s</a><br />\n' % (tmp, name)
         totaldocs += '</td>\n'
 
     totaldocs += '</tr></table>\n'
@@ -115,6 +115,7 @@ if True:
     
     # Title and introduction
     totaldocs = "# The functions of Visvis \n\n"
+    totaldocs += '*(Visvis version %s)*\n\n' % vv.__version__
     totaldocs += functionsDocstring
     
     # Insert links
@@ -122,7 +123,7 @@ if True:
     linkList = []
     for key in funcNames: 
         linkList.append( '<a href="#%s">%s</a>' % (key, key) )
-    totaldocs += "**Here's a list of all the functions currently available:**<br/>\n"
+    totaldocs += "**List of all available functions:**<br/>\n"
     totaldocs += wikimaker.create_table_from_list(linkList, 4) + '\n'
     
     totaldocs += '----\n\n'
@@ -164,7 +165,7 @@ Note that the text objects for the axis and legend are also children of
 the respective objects, but have been left out of the image for clarity. World
 objects are shown in blue.
 
-https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.png
+![graph_structure.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.png)
     """
     
     base_example_image_url = 'https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/'

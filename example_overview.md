@@ -69,5 +69,5 @@ Note that the text objects for the axis and legend are also children of
 the respective objects, but have been left out of the image for clarity. World
 objects are shown in blue.
 
-https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.png
+![graph_structure.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.png)
     

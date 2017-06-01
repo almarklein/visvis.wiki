@@ -1,6 +1,6 @@
 # Welcome to the Visvis docs!
 
-### Main ###
+### Visvis guide ###
 
   * [Introduction](Visvis_basics)
   * [Installation and requirements](Installation)
@@ -12,7 +12,7 @@
   * [Mission](Mission)
 
 
-### Visvis API (v1.9) ###
+### Visvis API ###
 
   * [The classes](classes)
   * [The functions](functions)

@@ -1,13 +1,17 @@
 # The classes of Visvis 
 
+*(Visvis version 1.9.4)*
+
+
 Visvis knows two kinds of visualization objects: 
 wibjects (widget objects) which have a position in screen coordinates, 
 and wobjects (world objects) which reside in a scene represented by an 
-Axes object. 
+``Axes`` object. 
 
-Most of the time, the wobjects represent the stuff we want 
-to visualize, and wibjects help doing that. Both the Wibject and Wobject 
-class inherit from visvis.BaseObject.
+Most of the time, the wobjects represent the stuff we want to visualize,
+and wibjects help doing that. Both the ``Wibject`` and ``Wobject`` class
+inherit from ``visvis.BaseObject``.
+
 <table width="100%"><tr>
 <td valign="top">
 <b>Base classes:</b><br />
@@ -76,7 +80,7 @@ class inherit from visvis.BaseObject.
 <a href="cls_Light">Light</a><br />
 <a href="cls_MotionMixin">MotionMixin</a><br />
 <a href="cls_MouseEvent">MouseEvent</a><br />
-<a href="cls_OrientationForWobjects_mixClass">OrientationForWobjects_mixClass</a><br />
+<a href="cls_OrientationForWobjects_mixClass">OrientationForWob...</a><br />
 <a href="cls_Point">Point</a><br />
 <a href="cls_Pointset">Pointset</a><br />
 <a href="cls_Position">Position</a><br />

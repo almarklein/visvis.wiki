@@ -1,24 +1,22 @@
 # The functions of Visvis 
 
-Visvis is object oriented by nature. However, 
-to facilitate creating the visualizing objects and performing other common
-tasks, a set of functions is available.
+*(Visvis version 1.9.4)*
 
-Certain functions that you might be used to from Matlab 
-or Matplotlib are not listed here; they are availabe as properties of the 
-wibjects and wobjects (mostly the Axes and Axis objects). 
 
-As a rule of thumb, a function
-is available if it creates something (as with xlabel, title, or colorbar) 
-and not if it changes a property (such as showGrid or xTicks). Of course,
-there are also functions that do something that cannot be done in an 
-object oriented way (such as getframe or imwrite).
+Visvis is object oriented by nature, but provides a convenient interface
+in the form of the following functions, inspired by the plotting
+interface of Matlab and Matplotlib.
 
-The functions are defined in the visvis/functions directory. 
-Anyone can make their own functions by creating a module in that 
-directory that defines a function with the same name as the module.
+Certain functions that you might be used to from Matlab or Matplotlib
+are not listed here; they are availabe as properties of the wibjects
+and wobjects (mostly the ``Axes`` and ``Axis`` objects). As a rule of
+thumb, a function is available if it creates something (as with
+``xlabel``, ``title``, or ``colorbar``) and not if it changes a property
+(such as ``showGrid`` or ``xTicks``). Further, there are also functions
+that do something that cannot be done in an object oriented way (such
+as ``getframe()`` or ``imwrite()``).
 
-**Here's a list of all the functions currently available:**<br/>
+**List of all available functions:**<br/>
 <table cellpadding='10px'><tr>
 <td valign="top">
 <a href="#aVolume">aVolume</a><br /><a href="#axis">axis</a><br /><a href="#bar">bar</a><br /><a href="#bar3">bar3</a><br /><a href="#boxplot">boxplot</a><br /><a href="#callLater">callLater</a><br /><a href="#cla">cla</a><br /><a href="#clf">clf</a><br /><a href="#close">close</a><br /><a href="#closeAll">closeAll</a><br /><a href="#colorbar">colorbar</a><br /><a href="#draw">draw</a><br /><a href="#figure">figure</a><br /><a href="#gca">gca</a><br /><a href="#gcf">gcf</a><br /></td>
