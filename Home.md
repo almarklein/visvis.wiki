@@ -19,7 +19,7 @@
   * [Mission](Mission)
 
 
-### Doc Topics ###
+### Topics ###
   * [Configuring visvis](Settings)
   * [Events, picking and timers](Events)
   * [The backends](Backends)
