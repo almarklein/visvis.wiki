@@ -83,7 +83,7 @@ if True:
         wikimaker.create_wiki_page('', cls)
     
     # Create a wiki file that gives an overview of all classes
-    totaldocs = "----\n\n= The classes of Visvis =\n\n"
+    totaldocs = "----\n\n# The classes of Visvis \n\n"
     totaldocs += classDocstring
 
     totaldocs += '<table width="100%"><tr>\n'
@@ -95,13 +95,13 @@ if True:
         totaldocs += '*%s:*\n' % classTypes[i]
         for cls in classLists[i]:
             tmp = wikimaker.get_class_name(cls)
-            totaldocs += '  * [cls_%s %s]\n' % (tmp, tmp)
+            totaldocs += '  * [%s](cls_%s]\n' % (tmp, tmp)
         totaldocs += '</td>\n'
 
     totaldocs += '</tr></table>\n'
 
     # Store file
-    f = open('classes.wiki', 'w')
+    f = open('classes.md', 'w')
     f.write(totaldocs)
     f.close()
     # Notify
@@ -112,7 +112,7 @@ if True:
 if True:
     
     # Title and introduction
-    totaldocs = "----\n\n= The functions of Visvis =\n\n"
+    totaldocs = "----\n\n# The functions of Visvis \n\n"
     totaldocs += functionsDocstring
     
     # Insert links
@@ -134,7 +134,7 @@ if True:
     totaldocs += '----\n\n'
     
     # Store in file
-    f = open('functions.wiki', 'w')
+    f = open('functions.md', 'w')
     f.write(totaldocs)
     f.close()
     # Notify
@@ -164,7 +164,7 @@ Note that the text objects for the axis and legend are also children of
 the respective objects, but have been left out of the image for clarity. World
 objects are shown in blue.
 
-http://wiki.visvis.googlecode.com/hg/images/graph_structure.png
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.png
     """
 
 
@@ -184,20 +184,20 @@ http://wiki.visvis.googlecode.com/hg/images/graph_structure.png
         example_names.append(name)
         
         # Create wiki page
-        text = '# Wiki page auto-generated from visvis examples\n\n'
+        text = '<!-- Wiki page auto-generated from visvis examples -->\n\n'
         # Include images
         for ext in ['png', 'gif']:
             im_name = 'images/examples/example_%s.%s' % (name, ext)
             if os.path.isfile(im_name):
-                text += 'http://wiki.visvis.googlecode.com/hg/' + im_name
+                text += 'https://raw.githubusercontent.com/wiki/almarklein/visvis/' + im_name
                 text += '\n\n'
         # Include code
         code = open(fname, 'rb').read().decode('utf-8')
-        text += '{{{\n%s\n}}}\n' % code
+        text += '```py\n%s\n```\n' % code
         if name == 'overview':
             text += overview_text
         # Write wiki page
-        fname_wiki = 'example_' + name + '.wiki'
+        fname_wiki = 'example_' + name + '.md'
         f = open(fname_wiki, 'wb')
         f.write(text.encode('utf-8'))
         f.close()
@@ -212,7 +212,7 @@ http://wiki.visvis.googlecode.com/hg/images/graph_structure.png
         # Select examples
         for name in groups[group]:
             if name in example_names:
-                text += '  * [%s %s]\n' % ('example_' + name, name)
+                text += '  * [%s](%s)\n' % (name, 'example_' + name)
                 example_names_processed.append(name)
             else:
                 print 'unknown example:', name
@@ -222,10 +222,10 @@ http://wiki.visvis.googlecode.com/hg/images/graph_structure.png
         text += '*Misc*\n'
         for name in example_names:
             if name not in example_names_processed:
-                text += '  * [%s %s]\n' % ('example_' + name, name)
+                text += '  * [%s](%s)\n' % (name, 'example_' + name)
     
     # Write overview page
-    fname_wiki = 'Examples.wiki'
+    fname_wiki = 'Examples.md'
     f = open(fname_wiki, 'wb')
     f.write(text.encode('utf-8'))
     f.close()
@@ -234,5 +234,5 @@ http://wiki.visvis.googlecode.com/hg/images/graph_structure.png
 if False: # todo: a list of all names...
     
     # Title and introduction
-    totaldocs = "----\n\n= A list of the names in the visvis namespace  =\n\n"
+    totaldocs = "----\n\n# A list of the names in the visvis namespace \n\n"
     totaldocs += ''

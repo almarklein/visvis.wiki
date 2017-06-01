@@ -1,7 +1,9 @@
 """ wikimaker.py
-Module to create wiki pages (for google code) from docstrings.
+Module to create wiki pages (for google code) from docstrings,
+updated to produce markdown pages served on the Github wiki.
 
 Copyright (c) 2010, Almar Klein
+Copyright (c) 2017, Almar Klein
 All rights reserved. BSD licensed.
 """
 
@@ -266,12 +268,10 @@ def get_property_docs(prop, name, class_name=''):
     docs = '\n'.join(doclines)
     
     # Return with markup
-    anchor = '==== <font color="#FFF">%s</font> ====\n'
-    contnt = '=== <font color="%s">%s</font> ===\n\n%s'
-    return anchor % name + contnt % (COLOR_PROP, header, docs)
-    
-    
-    
+    t = '## <a name="%s"></a> <font color="%s">%s</font>\n\n%s'
+    return t % (name, COLOR_PROP, header, docs)
+
+
 def get_function_docs(fun, name=None, class_name='', **kwargs):
     """ get_function_docs(fun, class_name='')
     
@@ -291,13 +291,10 @@ def get_function_docs(fun, name=None, class_name='', **kwargs):
         doclines[i] = "  " + doclines[i]
     docs = '\n'.join(doclines)
     
-    # Return with markup. Also return an invisible header so that the
-    # links will work. Use exclamation mark so it wont't be seen as Wiki link.
-    if name[0].isupper():
-        name = '!' + name
-    anchor = '==== <font color="#FFF">%s</font> ====\n'
-    contnt = '=== <font color="%s">%s</font> ===\n\n%s'
-    return anchor % name + contnt % (COLOR_FUNC, header, docs)
+    # if name[0].isupper():
+    #     name = '!' + name
+    t = '## <a name="%s"></a> <font color="%s">%s</font>\n\n%s'
+    return t % (name, COLOR_FUNC, header, docs)
 
 
 def get_class_docs(cls, package_name='', include_inherited=False):
@@ -354,22 +351,19 @@ def get_class_docs(cls, package_name='', include_inherited=False):
     # Init the variable to hold the docs
     total_docs = '----\n'
     
-    # Produce anchor
-    total_docs += '==== <font color="#FFF">%s</font> ====\n' % class_name.lower()
-    
     # Produce Title
     header, docs = split_docs(cls, class_name)
-    tmp = '= <font color="%s">class %s</font> =\n\n'
+    t = '## <a name="%s"></a> <font color="%s">%s</font>\n\n'
     if package_name:
-        total_docs += tmp % (COLOR_CLASS, package_name+'.'+header)
+        total_docs += t % (class_name, COLOR_CLASS, package_name+'.'+header)
     else:
-        total_docs += tmp % (COLOR_CLASS, header)
+        total_docs += t % (class_name, COLOR_CLASS, header)
     
     # Show inheritance
     bases = []
     for base in cls.__bases__:
         tmp = get_class_name(base)
-        bases.append( '[cls_%s %s]' % (tmp, tmp) )
+        bases.append( '[%s](cls_%s)' % (tmp, tmp) )
     total_docs += 'Inherits from %s.\n\n' % ', '.join(bases)
     
     # Insert docs itself
@@ -379,7 +373,7 @@ def get_class_docs(cls, package_name='', include_inherited=False):
     if properties:
         propList = []
         for key in sorted( properties.keys() ):
-            propList.append( '[#%s %s]' % (key, key) )
+            propList.append( '<a href="#%s">%s</a>' % (key, key) )
         tmp = '*The %s class implements the following properties:*<br/>'
         total_docs += tmp % class_name
         #propList = ['  * '+m for m in propList]
@@ -390,7 +384,7 @@ def get_class_docs(cls, package_name='', include_inherited=False):
     if methods:
         method_list = []
         for key in sorted( methods.keys() ):
-            method_list.append( '[#%s %s]' % (key, key) )
+            method_list.append( '<a href="#%s">%s</a>' % (key, key) )
         tmp = '*The %s class implements the following methods:*<br/>\n'
         total_docs += tmp % class_name
         #method_list = ['  * '+m for m in method_list]
@@ -399,13 +393,13 @@ def get_class_docs(cls, package_name='', include_inherited=False):
     
     # Insert properties
     if properties:
-        total_docs += '\n----\n\n== Properties ==\n\n'
+        total_docs += '\n----\n\n### Properties \n\n'
         for key in sorted( properties.keys() ):
             total_docs += properties[key] + '\n\n'
     
     # Insert methods
     if methods:
-        total_docs += '\n----\n\n== Methods ==\n\n'
+        total_docs += '\n----\n\n### Methods \n\n'
         for key in sorted( methods.keys() ):
             total_docs += methods[key] + '\n\n'
     
@@ -520,9 +514,9 @@ def create_wiki_page(fname, object, base_name='', **kwargs):
     # Auto-generate filename?
     if not fname:
         if isclass(object):
-            fname = 'cls_%s.wiki' % get_class_name(object)
+            fname = 'cls_%s.md' % get_class_name(object)
         elif 'function' in str(type(object)):
-            fname = 'fun_%s.wiki' % object.__name__
+            fname = 'fun_%s.md' % object.__name__
     
     # Get docs
     docs = get_docs(object, base_name, **kwargs)
@@ -531,10 +525,10 @@ def create_wiki_page(fname, object, base_name='', **kwargs):
     if fname:
         # Need extension?
         if not '.' in fname:
-            fname += '.wiki'
+            fname += '.md'
         # Open file and write
         f = open(fname, 'w')
-        f.write('#summary Docs generated by wikimaker.py\n\n')
+        f.write('<!--- Docs generated by wikimaker.py -->\n\n')
         f.write(docs)
         f.close()
         # Notify
