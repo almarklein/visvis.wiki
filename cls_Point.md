@@ -11,7 +11,7 @@ Represents a point or vector (of any dimension).
 This class implements many usefull operators such as addition and multiplication, and provides common mathematical operations that can be applied to points and pointsets.
 
 <b><u>Example</u></b><br />
-{{{
+```py
 p1 = Point(3.2,4)   # a 2D point
 p2 = p1.copy()      # make a copy
 p1`[`0`]` = 9           # set the first element
@@ -23,7 +23,7 @@ p2 = p1*2           # scale vector
 p2 = p1 * p2        # even for each dimension seperately
 p2 = p2.normalize() # make unit length
 
-}}}
+```
 
 
 **The Point class implements the following properties:**<br/><a href="#data">data</a>, <a href="#x">x</a>, <a href="#xi">xi</a>, <a href="#y">y</a>, <a href="#yi">yi</a>, <a href="#z">z</a>, <a href="#zi">zi</a>

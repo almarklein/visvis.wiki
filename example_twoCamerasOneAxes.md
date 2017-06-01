@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_twoCamerasOneAxes.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_twoCamerasOneAxes.png)
+
 ![example_twoCamerasOneAxes.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_twoCamerasOneAxes.gif)
 
 ```py

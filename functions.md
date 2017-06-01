@@ -736,7 +736,7 @@ as ``getframe()`` or ``imwrite()``).
   Note: the backend can be changed even when figures are created with another backend, but this is not recommended.
   
   <b><u>Example embedding in Qt4</u></b><br />
-  {{{
+  ```py
   # Near the end of the script:
   
   # Get app instance and create native app
@@ -751,7 +751,7 @@ as ``getframe()`` or ``imwrite()``).
   # Run main loop
   app.Run()
   
-  }}}
+  ```
 
 <a name="view"></a>
 

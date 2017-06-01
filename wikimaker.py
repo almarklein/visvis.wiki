@@ -67,12 +67,12 @@ def smart_format( text):
                     line.needNL = True
                 # Close example?
                 if inExample:
-                    lines3.insert(-1, '\n}}}\n')
+                    lines3.insert(-1, '\n```\n')
                 # Start example?
                 inExample = False
                 if prevLine.sText.lower().startswith('example'):
                     inExample = True
-                    line.text = '\n{{{' 
+                    line.text = '\n```py' 
                     line.needNL = False
         elif ' : ' in line.text:
             # Parameter (numpy style)
@@ -86,9 +86,9 @@ def smart_format( text):
             # Bullet or enumeration, wiki makes newline for bullets
             prevLine.needNL = False
             line.text = '\n' + line.text
-        elif line.sText[:3] in ['{{{', '}}}']:
+        elif line.sText.startswith(('```py', '```')):
             # Code block
-            if line.sText[0] == '{':
+            if line.sText.startswith('```py'):
                 inCode = True
             else:
                 inCode = False
@@ -113,7 +113,7 @@ def smart_format( text):
     
     # Finish example
     if inExample:
-        lines3.append('}}}\n')
+        lines3.append('```\n')
     
     # Done line by line formatting
     docs = ''.join(lines3)

@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_unsharpMasking.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_unsharpMasking.png)
+
 ![example_unsharpMasking.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_unsharpMasking.gif)
 
 ```py

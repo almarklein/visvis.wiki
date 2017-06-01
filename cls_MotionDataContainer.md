@@ -11,7 +11,7 @@ The motion data container is a wobject that can contain several data, which are 
 The data are simply stored as the wobject's children, and are made visible one at a time.
 
 <b><u>Example</u></b><br />
-{{{
+```py
 # read image
 ims = `[`vv.imread('astronaut.png')`]`
 
@@ -30,7 +30,7 @@ for im in ims:
     t = vv.imshow(im)
     t.parent = m
 
-}}}
+```
 
 
 **The MotionDataContainer class implements the following properties:**<br/><a href="#timer">timer</a>

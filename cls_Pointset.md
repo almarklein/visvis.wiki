@@ -21,7 +21,7 @@ A pointset provides an efficient way to store points. Internally the points are 
 The same mathematical operations that can be applied to a Point instance can also be applied to a Pointset instance. The operation is applied to all points in the set. For example pp.distance(3,4) returns an array with the distances of all points in pp to (3,4).
 
 <b><u>Example</u></b><br />
-{{{
+```py
 a  = <...>          # an existing 100x2 array
 pp1 = Pointset(2)   # pointset with two dimensions
 pp2 = Pointset(a)   # dito
@@ -34,7 +34,7 @@ pp`[`1,0`]`             # returns the value 3.0
 pp`[`:,1`]`             # get all y values
 pp.contains(3,4)    # will return True
 
-}}}
+```
 
 
 **The Pointset class implements the following properties:**<br/><a href="#data">data</a>
