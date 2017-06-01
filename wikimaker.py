@@ -9,11 +9,6 @@ All rights reserved. BSD licensed.
 
 import re
 
-COLOR_FUNC = '#066' #'#E50'
-COLOR_PROP = '#070' #'#900'
-COLOR_CLASS = '#00B' #'#080' 
-COLOR_PARAM = '#020'
-COLOR_HEAD = '#A50'
 
 def smart_format( text):
     
@@ -45,17 +40,13 @@ def smart_format( text):
     prevLine = Line('')     
     inExample = False
     inCode = False
-    inParameter = False
     
     # Format line by line
     lines3 = []
     for line in lines2:
         
         if not line.sText:
-            if inParameter:
-                lines3.append("</font>\n\n")
-                inParameter = False
-            elif inCode or inExample:
+            if inCode or inExample:
                 lines3.append("\n")
             else:
                 lines3.append("\n\n")
@@ -70,8 +61,8 @@ def smart_format( text):
             if underCount == len1 and len2 and  len1 >= len2:
                 # Header
                 if True:
-                    head = "<b><u><font color='%s'>%s</font></u></b><br />"
-                    lines3[-1] = head % (COLOR_HEAD, prevLine.sText)
+                    head = "<b><u>%s</u></b><br />"
+                    lines3[-1] = head % prevLine.sText
                     line.text = line.sText = ''
                     line.needNL = True
                 # Close example?
@@ -87,11 +78,8 @@ def smart_format( text):
             # Parameter (numpy style)
             tmp = line.text.split(' : ',1)
             line.text = '<u>' + tmp[0] + ' : ' + tmp[1] + '</u>' #+ tmp[1]
-            line.text += "<br /><font color='%s'>" % COLOR_PARAM
+            line.text += "<br />"
             # Handle parameter
-            if inParameter:
-                line.text = '</font>' + line.text
-            inParameter = True
             line.isParameter = True
             prevLine.needNL = True
         elif line.sText[:2] in ['* ', '# '] and not (inExample or inCode):
@@ -119,19 +107,10 @@ def smart_format( text):
         if prevLine.needNL:
             line.text = '<br />' + line.text
         
-        # Prepend font closing tag?
-        if inParameter and not line.isParameter:
-            line.text = '</font>' + line.text
-            inParameter = False
-        
         # Done with line
         prevLine = line
         lines3.append(line.text)
     
-    # Finish parameter
-    if inParameter:
-        lines3.append('</font>\n')
-        
     # Finish example
     if inExample:
         lines3.append('}}}\n')
@@ -141,14 +120,14 @@ def smart_format( text):
     
     # "Pack" underscores and asterix that are not intended as markup
     # Mark all asterixes that surround a word or bullet
-    docs = re.sub('(\s)\*(\w+)\*(\s)', '\g<1>\0\g<2>\0\g<3>', docs)
-    docs = re.sub( re.compile('^(\s+)\* ',re.MULTILINE), '\g<1>\0 ', docs)
+    # docs = re.sub('(\s)\*(\w+)\*(\s)', '\g<1>\0\g<2>\0\g<3>', docs)
+    # docs = re.sub( re.compile('^(\s+)\* ',re.MULTILINE), '\g<1>\0 ', docs)
     # Pack all remaining asterixes
-    docs = docs.replace('*',"`*`").replace('\0','*')
+    # docs = docs.replace('*',"`*`").replace('\0','*')
     # Do the same for underscores (but no need to look for bullets)
     # Underscores within a word do not need esacping.
-    docs = re.sub('(\s)_(\w+)_(\s)', '\g<1>\0\g<2>\0\g<3>', docs)
-    docs = docs.replace(' _'," `_`").replace('_ ', '`_` ').replace('\0','_')
+    # docs = re.sub('(\s)_(\w+)_(\s)', '\g<1>\0\g<2>\0\g<3>', docs)
+    # docs = docs.replace(' _'," `_`").replace('_ ', '`_` ').replace('\0','_')
     # Pack square brackets
     docs = docs.replace("[[","<BRACKL>").replace("]]","<BRACKR>")
     docs = docs.replace("[","`[`").replace("]","`]`")
@@ -268,8 +247,8 @@ def get_property_docs(prop, name, class_name=''):
     docs = '\n'.join(doclines)
     
     # Return with markup
-    t = '## <a name="%s"></a> <font color="%s">%s</font>\n\n%s'
-    return t % (name, COLOR_PROP, header, docs)
+    t = '<a name="%s"></a>\n\n### [<code>%s</code>](#%s)\n\n%s'
+    return t % (name, header, name, docs)
 
 
 def get_function_docs(fun, name=None, class_name='', **kwargs):
@@ -293,8 +272,11 @@ def get_function_docs(fun, name=None, class_name='', **kwargs):
     
     # if name[0].isupper():
     #     name = '!' + name
-    t = '## <a name="%s"></a> <font color="%s">%s</font>\n\n%s'
-    return t % (name, COLOR_FUNC, header, docs)
+    if class_name:
+        t = '<a name="%s"></a>\n\n### [<code>%s</code>](#%s)\n\n%s'
+    else:
+        t = '<a name="%s"></a>\n\n## [<code>%s</code>](#%s)\n\n%s'
+    return t % (name, header, name, docs)
 
 
 def get_class_docs(cls, package_name='', include_inherited=False):
@@ -349,15 +331,15 @@ def get_class_docs(cls, package_name='', include_inherited=False):
             properties[att] = get_property_docs(val, att, class_name )
     
     # Init the variable to hold the docs
-    total_docs = '----\n'
+    total_docs = ''
     
     # Produce Title
     header, docs = split_docs(cls, class_name)
-    t = '## <a name="%s"></a> <font color="%s">%s</font>\n\n'
+    t = '<a name="%s"></a>\n\n# [<code>%s</code>](#%s)\n\n'
     if package_name:
-        total_docs += t % (class_name, COLOR_CLASS, package_name+'.'+header)
+        total_docs += t % (class_name, package_name+'.'+header, class_name)
     else:
-        total_docs += t % (class_name, COLOR_CLASS, header)
+        total_docs += t % (class_name, header, class_name)
     
     # Show inheritance
     bases = []
@@ -374,37 +356,37 @@ def get_class_docs(cls, package_name='', include_inherited=False):
         propList = []
         for key in sorted( properties.keys() ):
             propList.append( '<a href="#%s">%s</a>' % (key, key) )
-        tmp = '*The %s class implements the following properties:*<br/>'
+        tmp = '**The %s class implements the following properties:**<br/>'
         total_docs += tmp % class_name
-        #propList = ['  * '+m for m in propList]
-        #total_docs += '\n'.join(propList) + '\n\n'
-        total_docs += create_table_from_list(propList) + '\n'
+        # propList = ['  * '+m for m in propList]
+        total_docs += ', '.join(propList) + '\n\n'
+        # total_docs += create_table_from_list(propList) + '\n'
     
     # Insert summary of methods with links
     if methods:
         method_list = []
         for key in sorted( methods.keys() ):
             method_list.append( '<a href="#%s">%s</a>' % (key, key) )
-        tmp = '*The %s class implements the following methods:*<br/>\n'
+        tmp = '**The %s class implements the following methods:**<br/>\n'
         total_docs += tmp % class_name
         #method_list = ['  * '+m for m in method_list]
-        #total_docs += '\n'.join(method_list) + '\n\n'
-        total_docs += create_table_from_list(method_list) + '\n'
+        total_docs += ', '.join(method_list) + '\n\n'
+        # total_docs += create_table_from_list(method_list) + '\n'
     
     # Insert properties
     if properties:
-        total_docs += '\n----\n\n### Properties \n\n'
+        total_docs += '\n\n## Properties \n\n'
         for key in sorted( properties.keys() ):
             total_docs += properties[key] + '\n\n'
     
     # Insert methods
     if methods:
-        total_docs += '\n----\n\n### Methods \n\n'
+        total_docs += '\n\n## Methods \n\n'
         for key in sorted( methods.keys() ):
             total_docs += methods[key] + '\n\n'
     
     # End with line
-    total_docs += '----\n\n'
+    # total_docs += '----\n\n'
     
     # Done
     return total_docs
@@ -487,7 +469,7 @@ def get_docs(object, base_name='', **kwargs):
     
     """
     
-    if isinstance(object, basestring):
+    if isinstance(object, str):
         return smart_format(object, **kwargs)
     elif isinstance(object, list):
         tmp = [get_docs(ob, base_name, **kwargs) for ob in object]
@@ -532,7 +514,7 @@ def create_wiki_page(fname, object, base_name='', **kwargs):
         f.write(docs)
         f.close()
         # Notify
-        print 'Wrote wiki page: ', fname
+        print('Wrote wiki page: ', fname)
     else:
         raise ValueError('Need filename.')
 

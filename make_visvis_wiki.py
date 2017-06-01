@@ -34,7 +34,8 @@ class inherit from visvis.BaseObject.
 
 # Establish what classes to use: all default wibjects and wobjects
 classes = set()
-for cls in vv.wibjects.__dict__.values() + vv.wobjects.__dict__.values():
+for cls in (list(vv.wibjects.__dict__.values()) + 
+            list(vv.wobjects.__dict__.values())):
     if isinstance(cls, type) and issubclass(cls, vv.base.BaseObject):
         classes.add(cls)
 
@@ -83,7 +84,7 @@ if True:
         wikimaker.create_wiki_page('', cls)
     
     # Create a wiki file that gives an overview of all classes
-    totaldocs = "----\n\n# The classes of Visvis \n\n"
+    totaldocs = "# The classes of Visvis \n\n"
     totaldocs += classDocstring
 
     totaldocs += '<table width="100%"><tr>\n'
@@ -92,10 +93,10 @@ if True:
                     'Wobject classes', 'Other classes']
     for i in range(4):
         totaldocs += '<td valign="top">\n'
-        totaldocs += '*%s:*\n' % classTypes[i]
+        totaldocs += '**%s:**\n' % classTypes[i]
         for cls in classLists[i]:
             tmp = wikimaker.get_class_name(cls)
-            totaldocs += '  * [%s](cls_%s]\n' % (tmp, tmp)
+            totaldocs += '  * [%s](#cls_%s]\n' % (tmp, tmp)
         totaldocs += '</td>\n'
 
     totaldocs += '</tr></table>\n'
@@ -105,21 +106,21 @@ if True:
     f.write(totaldocs)
     f.close()
     # Notify
-    print 'Made class overview.'
+    print('Made class overview.')
 
 
 # Create function API
 if True:
     
     # Title and introduction
-    totaldocs = "----\n\n# The functions of Visvis \n\n"
+    totaldocs = "# The functions of Visvis \n\n"
     totaldocs += functionsDocstring
     
     # Insert links
     funcNames = sorted( vv.functions._functionNames )
     linkList = []
     for key in funcNames: 
-        linkList.append( '[#%s %s]' % (key, key) )
+        linkList.append( '<a href="#%s">%s</a>' % (key, key) )
     totaldocs += "*Here's a list of all the functions currently available:*<br/>\n"
     totaldocs += wikimaker.create_table_from_list(linkList) + '\n'
     
@@ -131,14 +132,12 @@ if True:
         docs = wikimaker.get_function_docs(fun)
         totaldocs += docs + '\n\n'
     
-    totaldocs += '----\n\n'
-    
     # Store in file
     f = open('functions.md', 'w')
     f.write(totaldocs)
     f.close()
     # Notify
-    print 'Made docs for all functions.'
+    print('Made docs for all functions.')
 
 ##
 
@@ -208,18 +207,18 @@ https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.
     
     # Collect examples per group
     for group in groups:
-        text += '*%s*\n' % group            
+        text += '**%s**\n' % group            
         # Select examples
         for name in groups[group]:
             if name in example_names:
                 text += '  * [%s](%s)\n' % (name, 'example_' + name)
                 example_names_processed.append(name)
             else:
-                print 'unknown example:', name
+                print('unknown example:', name)
     
     # Collect misc examples
     if True:
-        text += '*Misc*\n'
+        text += '**Misc**\n'
         for name in example_names:
             if name not in example_names_processed:
                 text += '  * [%s](%s)\n' % (name, 'example_' + name)
