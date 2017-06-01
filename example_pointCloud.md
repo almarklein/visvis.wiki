@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_pointCloud.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_pointCloud.gif)
+
 ```py
 #!/usr/bin/env python
 

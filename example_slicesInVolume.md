@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_slicesInVolume.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_slicesInVolume.gif)
+
 ```py
 #!/usr/bin/env python
 """ This example illustrates how you can visualize

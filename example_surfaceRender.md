@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_surfaceRender.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_surfaceRender.gif)
+
 ```py
 #!/usr/bin/env python
 

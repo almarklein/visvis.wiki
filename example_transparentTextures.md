@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_transparentTextures.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_transparentTextures.png)
+
 ```py
 #!/usr/bin/env python
 

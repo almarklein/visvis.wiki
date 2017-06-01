@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_twoAxesOneCamera.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_twoAxesOneCamera.gif)
+
 ```py
 #!/usr/bin/env python
 

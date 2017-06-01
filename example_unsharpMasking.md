@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_unsharpMasking.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_unsharpMasking.gif)
+
 ```py
 #!/usr/bin/env python
 """ This example shows hoe the GLSL program for a 2D texture

@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_polarplots.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_polarplots.png)
+
 ```py
 #!/usr/bin/env python
 

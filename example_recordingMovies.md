@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_recordingMovies.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_recordingMovies.gif)
+
 ```py
 #!/usr/bin/env python
 

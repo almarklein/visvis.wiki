@@ -1,5 +1,9 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_meshes.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_meshes.png)
+
+![example_meshes.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_meshes.gif)
+
 ```py
 #!/usr/bin/env python
 """ This example shows all mesh objects that can be created out of the box.

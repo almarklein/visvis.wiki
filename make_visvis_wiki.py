@@ -96,6 +96,7 @@ if True:
         totaldocs += '<b>%s:</b><br />\n' % classTypes[i]
         for cls in classLists[i]:
             tmp = wikimaker.get_class_name(cls)
+            name = tmp if len(tmp) <= 20 else tmp[:17] + '...'
             totaldocs += '<a href="cls_%s">%s</a><br />\n' % (tmp, tmp)
         totaldocs += '</td>\n'
 
@@ -120,7 +121,7 @@ if True:
     funcNames = sorted( vv.functions._functionNames )
     linkList = []
     for key in funcNames: 
-        linkList.append( '<a href="#%s">%s</a><br />' % (key, key) )
+        linkList.append( '<a href="#%s">%s</a>' % (key, key) )
     totaldocs += "**Here's a list of all the functions currently available:**<br/>\n"
     totaldocs += wikimaker.create_table_from_list(linkList, 4) + '\n'
     
@@ -188,7 +189,7 @@ https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.
         # Include images
         for ext in ['png', 'gif']:
             im_name = 'example_%s.%s' % (name, ext)
-            if os.path.isfile(im_name):
+            if os.path.isfile('images/examples/' + im_name):
                 text += '![%s](%s)' % (im_name, base_example_image_url + im_name)
                 text += '\n\n'
         # Include code

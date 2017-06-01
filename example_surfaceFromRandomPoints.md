@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_surfaceFromRandomPoints.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_surfaceFromRandomPoints.png)
+
 ```py
 #!/usr/bin/env python
 """ Examples of using qhull via scipy to generate 3D plots in visvis.

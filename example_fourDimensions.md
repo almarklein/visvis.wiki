@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_fourDimensions.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_fourDimensions.gif)
+
 ```py
 #!/usr/bin/env python
 """ This example illustrates visualizing a four dimensional data set

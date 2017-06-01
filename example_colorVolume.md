@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_colorVolume.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_colorVolume.png)
+
 ```py
 #!/usr/bin/env python
 """ This example demonstrates rendering a color volume.

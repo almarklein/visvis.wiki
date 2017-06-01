@@ -1,5 +1,7 @@
 <!-- Wiki page auto-generated from visvis examples -->
 
+![example_embeddingInWx.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_embeddingInWx.png)
+
 ```py
 #!/usr/bin/env python
 """
