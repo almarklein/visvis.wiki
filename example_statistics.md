@@ -1,12 +1,12 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_statistics.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_statistics.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_statistics.png)
-
-```python
+```py
 #!/usr/bin/env python
 """ This example a coupe of ways to visualize statistic data.
 
-As an example I took the monthly temperature in the region where I live 
+As an example I took the monthly temperature in the region where I live
 (Twente, The Netherlands) over the period 1983-2010.
 
 This data was extracted from publicly available data obtained from the
@@ -65,12 +65,12 @@ mean_temps_per_month = [mean(tt) for tt in temps_per_month]
 vv.figure(1); vv.clf()
 
 # Show means in a normal bar chart
-a1 = vv.subplot(221); 
+a1 = vv.subplot(221)
 b2 = vv.bar(mean_temps_per_month)
 b2.color = 'r'
 
 # Show means in a 3D bar chart
-a2 = vv.subplot(222); 
+a2 = vv.subplot(222)
 b3 = vv.bar3(mean_temps_per_month)
 b3.color = 'g'
 a2.daspect = 1,1,0.3
@@ -94,8 +94,8 @@ for a in [a1, a2, a3, a4]:
         a.axis.zLabel = 'Temperature [C^o]'
         a.axis.showGridZ = True
     else:
-        a.axis.yLabel = 'Temperature [C^o]'  
-        a.axis.showGridY = True  
+        a.axis.yLabel = 'Temperature [C^o]'
+        a.axis.showGridY = True
         a.axis.xTicksAngle = -30
 
 app = vv.use()

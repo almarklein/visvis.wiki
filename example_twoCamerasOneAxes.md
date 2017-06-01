@@ -1,8 +1,8 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_twoCamerasOneAxes.gif
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_twoCamerasOneAxes.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_twoCamerasOneAxes.gif)
-
-```python
+```py
 #!/usr/bin/env python
 """ This example demonstrates how one can use two of the same cameras
 on the same axes.
@@ -24,8 +24,8 @@ class OurCamera1(vv.cameras.TwoDCamera):
 class OurCamera2(vv.cameras.TwoDCamera):
     _NAMES = ('our2', 9)
 
-# Draw an image    
-im = vv.imread('lena.png')
+# Draw an image
+im = vv.imread('astronaut.png')
 vv.imshow(im)
 vv.title('Press ALT+8 for cam1 and ALT+9 for cam2')
 
@@ -37,7 +37,7 @@ a.camera = OurCamera1()
 a.camera = OurCamera2()
 a.cameraType = 'our1' # We can do this because we set the _NAMES attribute
 
-# Increase zoom 
+# Increase zoom
 a.camera.zoom *= 2
 
 # Enter mainloop

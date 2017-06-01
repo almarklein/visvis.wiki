@@ -1,15 +1,15 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_colormaps.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_colormaps.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_colormaps.png)
-
-```python
+```py
 #!/usr/bin/env python
 
 import visvis as vv
 app = vv.use()
 
 # Get green channel of lena image
-im = vv.imread('lena.png')[:,:,1]
+im = vv.imread('astronaut.png')[:,:,1]
 
 # Make 4 subplots with different colormaps
 cmaps = [vv.CM_GRAY, vv.CM_JET, vv.CM_SUMMER, vv.CM_HOT]
@@ -21,4 +21,5 @@ for i in range(4):
     vv.colorbar()
 
 app.Run()
+
 ```

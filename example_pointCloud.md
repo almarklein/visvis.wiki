@@ -1,8 +1,8 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_pointCloud.gif
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_pointCloud.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_pointCloud.gif)
-
-```python
+```py
 #!/usr/bin/env python
 
 import numpy as np

@@ -1,12 +1,12 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_twoAxesOneCamera.gif
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_twoAxesOneCamera.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_twoAxesOneCamera.gif)
-
-```python
+```py
 #!/usr/bin/env python
 
-""" This example shows how to use the same camera for multiple axes, 
-which can be helpful if for example the axes show a different view 
+""" This example shows how to use the same camera for multiple axes,
+which can be helpful if for example the axes show a different view
 on the same data.
 """
 
@@ -14,7 +14,7 @@ import visvis as vv
 app = vv.use()
 
 # Read lena
-im1 = vv.imread('lena.png')
+im1 = vv.imread('astronaut.png')
 
 # Our second image is a thresholded image
 im2 = im1 > 100

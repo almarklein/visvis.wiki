@@ -1,17 +1,16 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_imageEdges.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_imageEdges.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_imageEdges.png)
-
-```python
+```py
 #!/usr/bin/env python
-""" This example shows hoe the GLSL program for a 2D texture 
+""" This example shows hoe the GLSL program for a 2D texture
 can be modified to achieve all kinds of graphic effects.
 In this example we will demonstrate showing the edges of an image.
 Also see the unsharpMasking example.
 """
 
 import visvis as vv
-import numpy as np
 
 # First define our part of the shading code
 # The '>>' Denote what piece of code we want to replace. We replace the
@@ -34,7 +33,7 @@ SH_2F_EDGE = vv.shaders.ShaderCodePart('edge', 'gradient magnitude',
 """)
 
 # Read image
-im = vv.imread('lena.png')
+im = vv.imread('astronaut.png')
 
 # Show two times, the second will be sharpened
 t = vv.imshow(im)
@@ -42,7 +41,7 @@ t = vv.imshow(im)
 # Insert our part in the fragment shader program
 t.shader.fragment.AddPart(SH_2F_EDGE)
 if False: # Use this line to switch back:
-    t.shader.fragment.RemovePart(SH_2F_EDGEL)
+    t.shader.fragment.RemovePart(SH_2F_EDGE)
 
 # In case there are bugs in the code, it might be helpfull to see the code
 # t.shader.fragment.ShowCode() # Shows the whole code

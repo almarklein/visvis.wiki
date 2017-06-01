@@ -1,10 +1,10 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_anisotropicData2.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_anisotropicData2.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_anisotropicData2.png)
-
-```python
+```py
 #!/usr/bin/env python
-""" 
+"""
 This example illustrates the use of the Aarray class.
 Particularly how the class is aware of slicing and adapts
 the origin and sampling accordingly. Visvis uses the sampling
@@ -17,7 +17,7 @@ from visvis import Aarray
 app = vv.use()
 
 # Load image and make Aarray
-im = vv.imread('lena.png')
+im = vv.imread('astronaut.png')
 im = Aarray(im)
 
 # Cut in four pieces, but also change resolution using different step sizes

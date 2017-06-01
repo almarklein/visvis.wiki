@@ -1,8 +1,8 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_embeddingInGTK.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_embeddingInGTK.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_embeddingInGTK.png)
-
-```python
+```py
 #!/usr/bin/env python
 """
 This example illustrates embedding a visvis figure in a GTK application.

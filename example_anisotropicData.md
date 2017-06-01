@@ -1,8 +1,8 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_anisotropicData.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_anisotropicData.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_anisotropicData.png)
-
-```python
+```py
 #!/usr/bin/env python
 import visvis as vv
 from visvis import Aarray
@@ -10,7 +10,7 @@ app = vv.use()
 
 # Let's say we have lena, but only the even pixels in the y dimension.
 # So each pixel should have twice the size in the y direction.
-im = vv.imread('lena.png')
+im = vv.imread('astronaut.png')
 im = im[::2,:,:]
 
 # Init a figure with two axes

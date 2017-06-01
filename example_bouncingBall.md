@@ -1,8 +1,8 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_bouncingBall.gif
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_bouncingBall.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_bouncingBall.gif)
-
-```python
+```py
 #!/usr/bin/env python
 """ This example shows a ball that bounces on a surface and has
 two balls rotating around it. It illustrates the use of timers
@@ -72,6 +72,5 @@ timer.Bind(onTimer)
 timer.Start()
 app = vv.use()
 app.Run()
-
 
 ```

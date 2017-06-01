@@ -1,8 +1,8 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_text.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_text.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_text.png)
-
-```python
+```py
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
@@ -12,16 +12,8 @@ world objects and labels.
 
 import visvis as vv
 
-# The next import is just to create a Unicode char in a way that works on Python2 and Python3
-from visvis.core.misc import unichr 
-
 # Define a piece of Unicode text in a py2.x py3.x compatible manner
-# On Py3.x you should do: hello = 'Привет пустошь'
-# On Py3.x you should do: hello = u'Привет пустошь'
-hello = 'Привет пустошь'
-if hasattr(hello, 'decode'):
-    hello = hello.decode('utf-8')
-
+hello = u'Привет пустошь'
 
 # Create figure and figure
 fig = vv.figure()
@@ -34,7 +26,7 @@ a.SetLimits((0,8), (-1,10))
 t1 = vv.Text(a, 'Visvis text', 0.2, 9, 0, 'mono', 30)
 t2 = vv.Text(a, '... with FreeType!', 1, 8, 0, 'serif', 12)
 t3 = vv.Text(a, '... and Unicode: %s!' % hello, 1, 7)
-t3 = vv.Text(a, '\Gamma\rho\epsilon\epsilon\kappa letters and ' + 
+t3 = vv.Text(a, '\Gamma\rho\epsilon\epsilon\kappa letters and ' +
                 ' \rightarrow math \otimes symbols', 1, 6)
 
 t2 = vv.Text(a, '\b{bold}, \i{italic}, and \b{\i{bolditalic}} \bfon\its' +

@@ -1,16 +1,16 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_meshes.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_meshes.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_meshes.png)
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_meshes.gif
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_meshes.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_meshes.gif)
-
-```python
+```py
 #!/usr/bin/env python
 """ This example shows all mesh objects that can be created out of the box.
 It also shows the different techniques to apply color to the meshes using
 plain color, colormaps and texture.
 
-On the website, this example also demonstrates the fly camera to fly through 
+On the website, this example also demonstrates the fly camera to fly through
 the mesh objects.
 
 """
@@ -37,8 +37,8 @@ line = vv.solidLine(pp+Point(9,3,0), radius = 0.2)
 
 # Let's put a face on that cylinder
 # This works because 2D texture coordinates are automatically generated for
-# the sphere, cone, cylinder and ring. 
-im = vv.imread('lena.png')
+# the sphere, cone, cylinder and ring.
+im = vv.imread('astronaut.png')
 cylinder.SetTexture(im)
 
 # Make the ring green
@@ -61,6 +61,5 @@ cone.colormap = vv.CM_JET
 vv.title('All mesh objects that can be created out of the box')
 app = vv.use()
 app.Run()
-
 
 ```

@@ -1,8 +1,8 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_drawing.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_drawing.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_drawing.png)
-
-```python
+```py
 #!/usr/bin/env python
 """ This example illustrates how to draw lines in an axis,
 for instance for creating annotations.
@@ -99,7 +99,7 @@ class Drawer:
     
     
     def OnUp(self, event):
-        """ Called when the mouse is released (when first pressed down 
+        """ Called when the mouse is released (when first pressed down
         in the axes).
         """
         

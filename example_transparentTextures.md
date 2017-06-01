@@ -1,8 +1,8 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_transparentTextures.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_transparentTextures.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_transparentTextures.png)
-
-```python
+```py
 #!/usr/bin/env python
 
 """ This example illustrates using transparant textures. This can be used,
@@ -18,7 +18,7 @@ app = vv.use()
 
 # Lena is our original image
 vv.clf()
-im = vv.imread('lena.png')
+im = vv.imread('astronaut.png')
 
 # Find the regions where there's relatively much blue
 mask = (im[:,:,0] < 200) & (im[:,:,2]>0.7*im[:,:,0])

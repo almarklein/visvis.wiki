@@ -1,8 +1,8 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_polarplots.png
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_polarplots.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_polarplots.png)
-
-```python
+```py
 #!/usr/bin/env python
 
 import visvis as vv

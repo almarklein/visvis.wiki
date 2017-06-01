@@ -1,12 +1,12 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_volumes.gif
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_volumes.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_volumes.gif)
-
-```python
+```py
 #!/usr/bin/env python
 
 import visvis as vv
-import numpy as np
+
 app = vv.use()
 vv.clf()
 
@@ -20,10 +20,10 @@ vv.zlabel('z axis')
 
 # show
 t = vv.volshow(vol, renderStyle='mip')
-# try the differtent render styles, for examample 
+# try the differtent render styles, for examample
 # "t.renderStyle='iso'" or "t.renderStyle='ray'"
 # If the drawing hangs, your video drived decided to render in software mode.
-# This is unfortunately (as far as I know) not possible to detect. 
+# This is unfortunately (as far as I know) not possible to detect.
 # It might help if your data is shaped a power of 2.
 
 # Get axes and set camera to orthographic mode (with a field of view of 70)

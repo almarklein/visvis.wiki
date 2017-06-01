@@ -1,20 +1,19 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_unsharpMasking.gif
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_unsharpMasking.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_unsharpMasking.gif)
-
-```python
+```py
 #!/usr/bin/env python
-""" This example shows hoe the GLSL program for a 2D texture 
+""" This example shows hoe the GLSL program for a 2D texture
 can be modified to achieve all kinds of graphic effects.
 In this example we will demonstrate sharpening an image using
 unsharp masking.
 """
 
 import visvis as vv
-import numpy as np
 
 # First define our part of the shading code
-# The '>>' Denote what piece of code we want to replace.  
+# The '>>' Denote what piece of code we want to replace.
 # There is a pre-loop section, that is executed before the anti-aliasing
 # loop. We use this to modify the aliasing kernel so it always does a fixed
 # amount of smoothing.
@@ -41,15 +40,15 @@ SH_2F_SHARPEN = vv.shaders.ShaderCodePart('sharpen','unsharp masking',
     >>--post-loop--
     float th = 0.05;
     vec4 normalColor = texture2D(texture, pos);
-    // Element-wise mask on blurred image (color1), using a threshold    
+    // Element-wise mask on blurred image (color1), using a threshold
     float mask = float(length(color1.rgb)-length(color2.rgb)>th);
     normalColor.rgb += mask * amount * (normalColor.rgb -color1.rgb);
     color1 = normalColor;
-    // --post-loop--    
+    // --post-loop--
 """)
 
 # Read image
-im = vv.imread('lena.png')
+im = vv.imread('astronaut.png')
 
 # Show two times, the second will be sharpened
 vv.subplot(121); t1 = vv.imshow(im)
@@ -69,6 +68,7 @@ def sliderCallback(event):
     t2.shader.SetStaticUniform('amount', slider.value)
     t2.Draw()
 slider = vv.Slider(t2.parent, (0.0, 1.5))
+slider.textColor = 'blue'
 slider.position = 0.05, 10, 0.9, 40
 slider.eventSliding.Bind(sliderCallback)
 sliderCallback(None) # init uniform

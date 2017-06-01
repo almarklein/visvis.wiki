@@ -1,8 +1,8 @@
+<!-- Wiki page auto-generated from visvis examples -->
 
+https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_fourDimensions.gif
 
-![https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_fourDimensions.gif](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/example_fourDimensions.gif)
-
-```python
+```py
 #!/usr/bin/env python
 """ This example illustrates visualizing a four dimensional data set
 (a series of 3D volumes). The same method can be used to visualize
@@ -30,7 +30,7 @@ for vol in vols:
     t.colormap = vv.CM_HOT
     # Remove comments to use iso-surface rendering
     #t.renderStyle = 'iso'
-    #t.isoThreshold = 0.2    
+    #t.isoThreshold = 0.2
 
 # set some settings
 a.daspect = 1,1,-1
