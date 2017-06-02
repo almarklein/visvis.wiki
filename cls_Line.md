@@ -13,7 +13,7 @@ Line objects can be created with the function vv.plot().
 <b><u>Performance tips</u></b><br /><br />
 The s, o (and .) styles can be drawn using standard OpenGL points if alpha is 1 or if no markeredge is drawn.
 
-Otherwise point sprites are used, which can be slower on some cards (like ATI, Nvidia performs quite ok with with sprites).
+Otherwise point sprites are used, which can be slower on some (older) cards (like ATI, Nvidia performs quite ok with with sprites).
 
 Some video cards simply do not support sprites (seen on ATI).
 

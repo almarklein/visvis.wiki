@@ -58,7 +58,7 @@ def smart_format( text):
                                                 "===" in line.text):
             underCount = line.text.count('-') + line.text.count('=')
             len1, len2 = len(line.text.strip()), len(prevLine.text.strip())
-            if underCount == len1 and len2 and  len1 >= len2:
+            if underCount == len1 and len2 and len1 >= len2:
                 # Header
                 if True:
                     head = "<b><u>%s</u></b><br />"
@@ -244,7 +244,7 @@ def get_property_docs(prop, name, class_name=''):
     """
     
     # Get docs
-    header, docs = split_docs (prop, name, class_name)
+    header, docs = split_docs(prop, name, class_name)
     
     # Add indentation (so it is uniform)
     doclines = docs.splitlines()

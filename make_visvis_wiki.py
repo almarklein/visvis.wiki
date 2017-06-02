@@ -1,4 +1,4 @@
-import os, sys
+import os
 import visvis as vv
 import wikimaker
 
@@ -168,7 +168,8 @@ objects are shown in blue.
 ![graph_structure.png](https://raw.githubusercontent.com/wiki/almarklein/visvis/images/graph_structure.png)
     """
     
-    base_example_image_url = 'https://raw.githubusercontent.com/wiki/almarklein/visvis/images/examples/'
+    base_example_image_url = 'https://raw.githubusercontent.com/wiki/almarklein/visvis/'
+    image_subdir = 'images/examples/'
 
     # Select examples dir
     tmp = vv.misc.getResourceDir()
@@ -190,8 +191,8 @@ objects are shown in blue.
         # Include images
         for ext in ['png', 'gif']:
             im_name = 'example_%s.%s' % (name, ext)
-            if os.path.isfile('images/examples/' + im_name):
-                text += '![%s](%s)' % (im_name, base_example_image_url + im_name)
+            if os.path.isfile(image_subdir + im_name):
+                text += '![%s](%s)' % (im_name, base_example_image_url + image_subdir + im_name)
                 text += '\n\n'
         # Include code
         code = open(fname, 'rb').read().decode('utf-8')

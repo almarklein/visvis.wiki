@@ -1,4 +1,4 @@
-import os, sys
+import os
 import visvis as vv
 
 for fname in os.listdir('.'):
