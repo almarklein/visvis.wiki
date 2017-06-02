@@ -171,8 +171,11 @@ def split_docs(ob, name, base_name=''):
     
     # Depending on class, analyse signature, or use a default signature.
     
-    if 'function' in str(type(ob)):
+    if 'function' in str(type(ob)) or 'classmethod' in str(type(ob)):
         header = name + '()'
+        
+        if 'classmethod' in str(type(ob)):
+            docs = smart_format(ob.__func__.__doc__)
         
         # Is the signature in the docstring?
         if docs.startswith(name+'('):
@@ -213,6 +216,9 @@ def split_docs(ob, name, base_name=''):
                 header = header.replace('|','')
         elif docs.startswith(name):
             header, sep, docs = docs.partition('\n')
+    
+    else:
+        raise RuntimeError('Dont know how to process docs for type %s' % type(ob))
     
     # Remove spaces from header
     for i in range(10):
@@ -325,7 +331,7 @@ def get_class_docs(cls, package_name='', include_inherited=False):
             continue
         
         # Get info
-        if 'function' in str(type(val)):
+        if 'function' in str(type(val)) or 'method' in str(type(val)):
             methods[att] = get_function_docs(val, att, class_name)
         elif 'property' in str(type(val)):
             properties[att] = get_property_docs(val, att, class_name )

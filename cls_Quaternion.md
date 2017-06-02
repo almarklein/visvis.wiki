@@ -13,7 +13,7 @@ A quaternion is a mathematically convenient way to describe rotations.
 
 
 **The Quaternion class implements the following methods:**<br/>
-<a href="#conjugate">conjugate</a>, <a href="#copy">copy</a>, <a href="#exp">exp</a>, <a href="#get_axis_angle">get_axis_angle</a>, <a href="#get_matrix">get_matrix</a>, <a href="#inverse">inverse</a>, <a href="#log">log</a>, <a href="#norm">norm</a>, <a href="#normalize">normalize</a>, <a href="#rotate_point">rotate_point</a>
+<a href="#conjugate">conjugate</a>, <a href="#copy">copy</a>, <a href="#create_from_axis_angle">create_from_axis_angle</a>, <a href="#create_from_euler_angles">create_from_euler_angles</a>, <a href="#exp">exp</a>, <a href="#get_axis_angle">get_axis_angle</a>, <a href="#get_matrix">get_matrix</a>, <a href="#inverse">inverse</a>, <a href="#log">log</a>, <a href="#norm">norm</a>, <a href="#normalize">normalize</a>, <a href="#rotate_point">rotate_point</a>
 
 
 
@@ -33,6 +33,24 @@ A quaternion is a mathematically convenient way to describe rotations.
 ### [<code>Quaternion.copy()</code>](#copy)
 
   Create an exact copy of this quaternion.
+  
+  
+  
+
+<a name="create_from_axis_angle"></a>
+
+### [<code>Quaternion.create_from_axis_angle(angle, ax, ay, ax)</code>](#create_from_axis_angle)
+
+  Classmethod to create a quaternion from an axis-angle representation. (angle should be in radians).
+  
+  
+  
+
+<a name="create_from_euler_angles"></a>
+
+### [<code>Quaternion.create_from_euler_angles( rx, ry, rz)</code>](#create_from_euler_angles)
+
+  Classmethod to create a quaternion given the euler angles.
   
   
   
