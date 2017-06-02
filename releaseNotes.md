@@ -1,12 +1,31 @@
-
----
-
-
 ## Future work ##
 
 Visvis is a relatively complete library, but my work on it is 
 limited to maintenance such as fixing bugs and implementing small
 features. 
+
+## Release 1.10.0 (02-06-2017)
+
+Functional changes:
+
+* Support for PyQt5.
+* The `imread()`, `imwrite(), `movieRead(), `movieWrite()` functions are now fully based on imageio.
+* Deprecate `visvis.vvmovie` module.
+* New functions for `isosurface()` and `isocontour()` (they were previuosuly hidden in `visvis.utils.iso`).
+* The `isosurface()` and `isocontour()` functions are now based on scikit-image.
+* Fixed indexing using floats in a few places (is now forbidden in numpy).
+* Color can also be long names (e.g. 'red').
+* The `Slider` class has a `textColor` property.
+* The `Slider` class does its formatting much better.
+* Fixed that lines with a lot (>10000) points look thin (#95).
+
+Other changes:
+
+* Use `astronaut.png` instead of `lena.png` in all examples.
+* We now have CI (flake8 and a few unit tests)!
+* Docs can be generated again (now for the Github wiki).
+* Made images in docs work again.
+* Docs should look better overall.
 
 ## Release 1.9.4 (02-02-2017)
 
@@ -354,5 +373,3 @@ Also much care was taken to make visvis work on older systems that do not have t
 ## Release 1.0 ##
 The first official release.
 
-
----
