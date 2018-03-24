@@ -4,7 +4,6 @@
 
 # [<code>BaseObject(parent)</code>](#BaseObject)
 
-Inherits from [object](cls_object).
 
 The base class for wibjects and wobjects. Instances of classes inherited from this class represent something that can be drawn.
 
