@@ -5,6 +5,14 @@ limited to maintenance such as fixing bugs and implementing small
 features. 
 
 
+## Release 1.12.xx (01-10-2019 ish)
+
+Support for high-respolution (a.k.a. hi-dpi or retina displays):
+
+* New `figure.devicePixelRatio` property.
+* Qt sets it automatically.
+
+
 ## Release 1.11.3 (01-10-2019)
 
 * Fix a small but nasty bug that makes visvis crash on some Windows 10 machine. (see #110).
@@ -22,6 +30,7 @@ features.
 * Python 3.7 support.
 * Fix that some indexing used floats, causing numpy warnings.
 * Several small fixes and improvements.
+
 
 ## Release 1.10.0 (02-06-2017)
 
