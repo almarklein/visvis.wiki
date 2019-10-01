@@ -4,6 +4,25 @@ Visvis is a relatively complete library, but my work on it is
 limited to maintenance such as fixing bugs and implementing small
 features. 
 
+
+## Release 1.11.3 (01-10-2019)
+
+* Fix a small but nasty bug that makes visvis crash on some Windows 10 machine. (see #110).
+
+
+## Release 1.11.2 (27-03-2019)
+
+* Support for PySide2
+* Prevent Numpy zerodevision warnings.
+* Add option to `vv.figure(nr, clear=True)`
+
+
+## Release 1.11.1 (23-04-2018)
+
+* Python 3.7 support.
+* Fix that some indexing used floats, causing numpy warnings.
+* Several small fixes and improvements.
+
 ## Release 1.10.0 (02-06-2017)
 
 Functional changes:
