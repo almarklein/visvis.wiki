@@ -5,7 +5,18 @@ limited to maintenance such as fixing bugs and implementing small
 features. 
 
 
-## Release 1.12.xx (01-10-2019 ish)
+## Release 1.13.0 (14-12-2020)
+
+* Add support for Python 3.9.
+* Change CI to GitHub Actions.
+
+
+## Release 1.12.4 (25-05-2020)
+
+* A fix for text color on certain devices.
+
+
+## Release 1.12.3 (06-04-2020)
 
 Support for high-respolution (a.k.a. hi-dpi or retina displays):
 
