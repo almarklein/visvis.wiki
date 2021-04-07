@@ -3,6 +3,14 @@ If you have a question that's not in the list, feel free to post a message in th
 
 ---
 
+**Can I use Visvis on Linux with Wayland?**
+
+If you're on Linux with the Wayland compositor, you'll need to add these lines before importing Qt:
+```py
+import os
+os.environ['WAYLAND_DISPLAY'] = ''
+os.environ['QT_QPA_PLATFORM'] = ''
+```
 
 **Why won't Visvis render 3D data on my system?**
 
