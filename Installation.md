@@ -26,3 +26,12 @@ There are several ways to get visvis:
   * Download the latest zip-file and put the directory contained within in a directory on your PYTHONPATH.
   * Check out the latest source from Mercurial in a directory on your PYTHONPATH.
   * Windows users can download the installer.
+
+### Running on Wayland ###
+
+If you're on Linux with the Wayland compositor, you'll need to add these lines before importing Qt:
+```py
+import os
+os.environ['WAYLAND_DISPLAY'] = ''
+os.environ['QT_QPA_PLATFORM'] = ''
+``` 
