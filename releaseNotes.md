@@ -4,6 +4,13 @@ Visvis is a relatively complete library, but my work on it is
 limited to maintenance such as fixing bugs and implementing small
 features. 
 
+## Release 1.14.0 (16-12-2022)
+
+* Add support for Python 3.10 and 3.11.
+* Add support for PySide6.
+* Add support for GLFW, a new light and stable backend! It's the new default.
+* Fix hidpi issues for Qt backends.
+
 
 ## Release 1.13.0 (14-12-2020)
 
